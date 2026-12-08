@@ -22,8 +22,8 @@ script = ExtResource("1_r1mnt")
 
 [node name="background" type="Sprite2D" parent="."]
 z_index = -1
-position = Vector2(640, 512)
-scale = Vector2(1, 1.0039216)
+position = Vector2(969.00006, 538)
+scale = Vector2(1.5224608, 1.5284313)
 texture = ExtResource("2_vr35g")
 
 [node name="MPFCarousel" type="Control" parent="."]
@@ -37,13 +37,17 @@ metadata/_custom_type_script = "uid://dpe3dq8axt3g7"
 [node name="team_cherry" type="Node2D" parent="MPFCarousel"]
 
 [node name="team_cherry_logo" type="Sprite2D" parent="MPFCarousel/team_cherry"]
-position = Vector2(640, 640)
+position = Vector2(985, 698)
 scale = Vector2(0.6, 0.6)
 texture = ExtResource("4_vr35g")
 
 [node name="team_cherry_text" type="Label" parent="MPFCarousel/team_cherry"]
-offset_right = 1288.0
-offset_bottom = 316.0
+offset_left = 345.0
+offset_top = 58.0
+offset_right = 1633.0
+offset_bottom = 374.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "A Special Thanks To
@@ -52,8 +56,8 @@ horizontal_alignment = 1
 vertical_alignment = 1
 
 [node name="map" type="Sprite2D" parent="MPFCarousel"]
-position = Vector2(640, 511)
-scale = Vector2(1, 1.0019531)
+position = Vector2(688.6549, 550)
+scale = Vector2(1.0760233, 1.078125)
 texture = ExtResource("6_bo6y5")
 
 [node name="credits" type="Label" parent="MPFCarousel"]
@@ -76,12 +80,14 @@ metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
 [node name="title" type="Label" parent="MPFCarousel"]
 layout_mode = 0
-offset_left = 741.0
-offset_top = -8.0
-offset_right = 1313.0
-offset_bottom = 469.0
+offset_left = 1156.0
+offset_top = 24.0
+offset_right = 1905.0
+offset_bottom = 632.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
-theme_override_font_sizes/font_size = 110
+theme_override_font_sizes/font_size = 140
 text = "Hollow 
 Knight 
 Pinball"
@@ -93,29 +99,35 @@ position = Vector2(-1.5258789e-05, -1.5258789e-05)
 scale = Vector2(1, 1.0000001)
 
 [node name="mpf_logo" type="Sprite2D" parent="MPFCarousel/mpf_and_cobrapin_logo"]
-position = Vector2(247.00003, 219.99997)
-scale = Vector2(1.2283951, 1.1543208)
+position = Vector2(302.00003, 271.68338)
+scale = Vector2(1.5679013, 1.4733542)
 texture = ExtResource("8_bvyxe")
 
 [node name="cobrapin_logo" type="Sprite2D" parent="MPFCarousel/mpf_and_cobrapin_logo"]
-position = Vector2(310, 887.9999)
-scale = Vector2(0.43447095, 0.4082716)
+position = Vector2(393.9118, 858.4305)
+scale = Vector2(0.57432395, 0.5396912)
 texture = ExtResource("9_gvrry")
 
 [node name="last_scores_1p" type="Node2D" parent="MPFCarousel"]
+position = Vector2(345, 11)
 
 [node name="1p_title" type="Label" parent="MPFCarousel/last_scores_1p"]
 offset_right = 1278.0
 offset_bottom = 284.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("10_vr35g")
 theme_override_font_sizes/font_size = 110
 text = "Last Game Scores:"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="p1_score_1p" type="Label" parent="MPFCarousel/last_scores_1p"]
 offset_right = 1272.0
 offset_bottom = 1022.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -127,21 +139,28 @@ variable_name = "player1_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="last_scores_2p" type="Node2D" parent="MPFCarousel"]
+position = Vector2(345, 11)
 
 [node name="2p_title" type="Label" parent="MPFCarousel/last_scores_2p"]
 offset_right = 1278.0
 offset_bottom = 284.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("10_vr35g")
 theme_override_font_sizes/font_size = 110
 text = "Last Game Scores:"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="p1_score_2p" type="Label" parent="MPFCarousel/last_scores_2p"]
 offset_right = 1272.0
 offset_bottom = 731.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -153,10 +172,13 @@ variable_name = "player1_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="p2_score_2p" type="Label" parent="MPFCarousel/last_scores_2p"]
 offset_right = 1272.0
 offset_bottom = 1022.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -168,21 +190,28 @@ variable_name = "player2_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="last_scores_3p" type="Node2D" parent="MPFCarousel"]
+position = Vector2(345, 11)
 
 [node name="3p_title" type="Label" parent="MPFCarousel/last_scores_3p"]
 offset_right = 1278.0
 offset_bottom = 284.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("10_vr35g")
 theme_override_font_sizes/font_size = 110
 text = "Last Game Scores:"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="p1_score_3p" type="Label" parent="MPFCarousel/last_scores_3p"]
 offset_right = 1272.0
 offset_bottom = 731.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -194,10 +223,13 @@ variable_name = "player1_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="p2_score_3p" type="Label" parent="MPFCarousel/last_scores_3p"]
 offset_right = 1272.0
 offset_bottom = 1022.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -209,11 +241,14 @@ variable_name = "player2_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="p3_score_3p" type="Label" parent="MPFCarousel/last_scores_3p"]
 offset_top = 281.0
 offset_right = 1272.0
 offset_bottom = 1022.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -225,21 +260,28 @@ variable_name = "player3_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="last_scores_4p" type="Node2D" parent="MPFCarousel"]
+position = Vector2(345, 11)
 
 [node name="4p_title" type="Label" parent="MPFCarousel/last_scores_4p"]
 offset_right = 1278.0
 offset_bottom = 284.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("10_vr35g")
 theme_override_font_sizes/font_size = 110
 text = "Last Game Scores:"
 horizontal_alignment = 1
 vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
 
 [node name="p1_score_4p" type="Label" parent="MPFCarousel/last_scores_4p"]
 offset_right = 1272.0
 offset_bottom = 731.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -251,10 +293,13 @@ variable_name = "player1_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="p2_score_4p" type="Label" parent="MPFCarousel/last_scores_4p"]
 offset_right = 1272.0
 offset_bottom = 1022.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -266,11 +311,14 @@ variable_name = "player2_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="p3_score_4p" type="Label" parent="MPFCarousel/last_scores_4p"]
 offset_top = 281.0
 offset_right = 1272.0
 offset_bottom = 1022.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -282,11 +330,14 @@ variable_name = "player3_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="p4_score_4p" type="Label" parent="MPFCarousel/last_scores_4p"]
 offset_top = 549.0
 offset_right = 1272.0
 offset_bottom = 1022.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 110
 text = "123456"
@@ -298,19 +349,22 @@ variable_name = "player4_score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+metadata/_edit_use_anchors_ = true
 
 [node name="tutorial_slash" type="Node2D" parent="MPFCarousel"]
 
 [node name="tutorial_slash_image" type="Sprite2D" parent="MPFCarousel/tutorial_slash"]
-position = Vector2(413.00006, 501)
-scale = Vector2(1.5694444, 1.5694444)
+position = Vector2(694, 480.99997)
+scale = Vector2(1.9541667, 1.9541665)
 texture = ExtResource("11_q4ha8")
 
 [node name="tutorial_slash_text" type="Label" parent="MPFCarousel/tutorial_slash"]
-offset_left = 3.0
-offset_top = 337.0
-offset_right = 1277.0
-offset_bottom = 1283.0
+offset_left = 605.0
+offset_top = 383.0
+offset_right = 1879.0
+offset_bottom = 1329.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 80
 text = "Hitting Purple Shots Will Do Damage to Enemies and Advance Modes"
@@ -321,15 +375,15 @@ autowrap_mode = 2
 [node name="tutorial_damage" type="Node2D" parent="MPFCarousel"]
 
 [node name="tutorial_damage_image" type="Sprite2D" parent="MPFCarousel/tutorial_damage"]
-position = Vector2(444, 509)
-scale = Vector2(1.629514, 1.6295139)
+position = Vector2(672.00006, 519)
+scale = Vector2(1.9953126, 1.9953125)
 texture = ExtResource("12_qvr08")
 
 [node name="tutorial_damage_text" type="Label" parent="MPFCarousel/tutorial_damage"]
-offset_left = 749.0
-offset_top = 8.0
-offset_right = 1273.0
-offset_bottom = 1031.0
+offset_left = 1363.0
+offset_top = 25.0
+offset_right = 1887.0
+offset_bottom = 1048.0
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 70
 text = "Most Modes Don't Have Timers Enemies do Damage Instead Either Directley or When You Hit Red Shots"
@@ -340,15 +394,17 @@ autowrap_mode = 2
 [node name="tutorial_dodge" type="Node2D" parent="MPFCarousel"]
 
 [node name="tutorial_dodge_image" type="Sprite2D" parent="MPFCarousel/tutorial_dodge"]
-position = Vector2(419.00006, 502.00003)
-scale = Vector2(1.6083333, 1.6083333)
+position = Vector2(717, 468)
+scale = Vector2(1.9458334, 1.9458334)
 texture = ExtResource("13_n85b2")
 
 [node name="tutorial_dodge_text" type="Label" parent="MPFCarousel/tutorial_dodge"]
-offset_left = -4.0
-offset_top = 335.0
-offset_right = 1284.0
-offset_bottom = 1281.0
+offset_left = 596.0
+offset_top = 363.0
+offset_right = 1884.0
+offset_bottom = 1309.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 80
 text = "Hitting Blue Shots Will Allow You to Dodge Attacks Resseting the Timer Untill The Enemie Attacks Again"
@@ -359,18 +415,20 @@ autowrap_mode = 2
 [node name="tutorial_heal" type="Node2D" parent="MPFCarousel"]
 
 [node name="tutorial_heal_image" type="Sprite2D" parent="MPFCarousel/tutorial_heal"]
-position = Vector2(334, 503)
-scale = Vector2(1.5069447, 1.5069445)
+position = Vector2(666, 414)
+scale = Vector2(2.0215278, 2.0215278)
 texture = ExtResource("14_y7fsi")
 
 [node name="tutorial_heal_text" type="Label" parent="MPFCarousel/tutorial_heal"]
-offset_left = -11.0
+offset_left = 603.0
 offset_top = 332.0
-offset_right = 1277.0
+offset_right = 1891.0
 offset_bottom = 1278.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
 theme_override_fonts/font = ExtResource("4_nlvwg")
 theme_override_font_sizes/font_size = 65
-text = "Damaging Enemies Will Give You Soul That You Can Use to Cast Spells (Multiball) or Hold Both Flippers to Heal (Increasing Mode Timers)"
+text = "Damaging Enemies Will Give You Soul That You Can Use to Cast Spells (Multiball) or Hold Both Flippers to Heal (Increasing Your Health)"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2

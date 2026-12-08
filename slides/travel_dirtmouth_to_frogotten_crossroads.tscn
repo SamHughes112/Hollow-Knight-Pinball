@@ -26,20 +26,20 @@ metadata/_custom_type_script = "uid://dpe3dq8axt3g7"
 
 [node name="travel_1" type="Sprite2D" parent="travel_dirtmouth_to_frogotten_crossroads"]
 z_index = 1
-position = Vector2(374.00006, 514)
-scale = Vector2(1.5194445, 1.5194445)
+position = Vector2(726, 443.00003)
+scale = Vector2(1.9092011, 1.9092013)
 texture = ExtResource("3_x1uvv")
 
 [node name="travel_2" type="Sprite2D" parent="travel_dirtmouth_to_frogotten_crossroads"]
 z_index = 1
-position = Vector2(286.00006, 509)
-scale = Vector2(1.6277778, 1.6277778)
+position = Vector2(740, 500)
+scale = Vector2(1.9124999, 1.9124999)
 texture = ExtResource("4_xs6dd")
 
 [node name="travel_3" type="Sprite2D" parent="travel_dirtmouth_to_frogotten_crossroads"]
 z_index = 1
-position = Vector2(404, 496)
-scale = Vector2(1.5694444, 1.5694444)
+position = Vector2(728.99994, 486.99994)
+scale = Vector2(1.8958334, 1.8958334)
 texture = ExtResource("5_4mit4")
 
 [node name="shots_left" type="Label" parent="."]
@@ -49,8 +49,10 @@ anchors_preset = 11
 anchor_left = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = -435.0
-offset_bottom = -746.0
+offset_left = 230.0
+offset_top = -3.0
+offset_right = 665.0
+offset_bottom = -749.0
 grow_horizontal = 0
 grow_vertical = 2
 theme_override_colors/font_color = Color(1, 1, 1, 1)
@@ -75,9 +77,10 @@ layout_mode = 1
 anchors_preset = -1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -857.0
-offset_top = 14.0
-offset_bottom = 123.0
+offset_left = -192.0
+offset_top = 11.0
+offset_right = 665.0
+offset_bottom = 120.0
 grow_horizontal = 0
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)

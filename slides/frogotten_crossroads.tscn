@@ -12,6 +12,6 @@ script = ExtResource("1_pnthm")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
 [node name="frogotten_crossroads_bench" type="Sprite2D" parent="."]
-position = Vector2(360, 514.00006)
-scale = Vector2(1.475, 1.475)
+position = Vector2(728, 497.00003)
+scale = Vector2(1.9222225, 1.9222223)
 texture = ExtResource("2_skp5y")

@@ -12,6 +12,6 @@ script = ExtResource("1_n5qtc")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
 [node name="dirtmouth_bench" type="Sprite2D" parent="."]
-position = Vector2(608.77783, 440.25003)
-scale = Vector2(1.6437501, 1.6437501)
+position = Vector2(744.00006, 486.00006)
+scale = Vector2(1.8729167, 1.8729165)
 texture = ExtResource("2_mvexj")

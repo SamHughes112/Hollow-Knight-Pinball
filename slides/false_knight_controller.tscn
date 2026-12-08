@@ -12,6 +12,6 @@ script = ExtResource("1_374vv")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
 [node name="FalseKnightDefault" type="Sprite2D" parent="."]
-position = Vector2(487, 572)
-scale = Vector2(1.7555554, 1.7555556)
+position = Vector2(719, 547.00006)
+scale = Vector2(2.0374997, 2.0375)
 texture = ExtResource("2_nfws3")
