@@ -31,6 +31,7 @@ shots:
   back_right_target_mask:
     switch: s_back_right_target
 
+#add. update with a little more switches both above and below
 shot_groups:
   mask_update:
     shots:
@@ -47,7 +48,7 @@ shot_groups:
       - back_middle_right_target_mask
       - back_right_target_mask
 
-#All modes that run out of masks need to be put here including all of their sub modes
+#add. All modes that run out of masks need to be put here including all of their sub modes
 event_player:
   mask_update_hit{current_player.masks <= 0}:
     - stop_mode_false_knight_controller

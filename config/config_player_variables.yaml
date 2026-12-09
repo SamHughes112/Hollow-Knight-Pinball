@@ -42,3 +42,11 @@ player_vars:
     initial_value: 0
   max_soul:
     initial_value: 9
+  number_of_modes_completed:
+    initial_value: 0
+
+#False Knight
+  false_knight_health:
+    initial_value: 5
+  false_knight_armor:
+    initial_value: 1

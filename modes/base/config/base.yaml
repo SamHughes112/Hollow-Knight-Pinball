@@ -23,7 +23,7 @@ event_player:
     - start_mode_dirtmouth
     - start_mode_mask_controller
 
-  #Every mode needs to stop here
+  #add. Every mode needs to stop here
   mode_base_will_stop:
     - stop_mode_right_orbit
     - stop_mode_slingshots
@@ -37,6 +37,8 @@ event_player:
     - stop_mode_pop_bumper
     - stop_mode_dirtmouth
     - stop_mode_false_knight_controller
+    - stop_mode_false_knight_attack
+    - stop_mode_false_knight_stun
     - stop_mode_frogotten_crossroads
     - stop_mode_travel_dirtmouth_to_frogotten_crossroads
     - stop_mode_carousel_mode_select
@@ -45,6 +47,7 @@ event_player:
 slide_player:
   mode_base_started: base
 
+#add. Need to stop music for all modes here
 sound_player:
   mode_attract_stopped:
     hollow_knight_theme:
@@ -69,6 +72,7 @@ variable_player:
     mode_active:
       int: 0
       action: set
+    #add. add the code here for enabeling vengfull spirit
   mode_lane_to_pop_stopped:
     lane_to_pop_active:
       int: 0
@@ -120,3 +124,9 @@ variable_player:
     targets_active:
       int: 0
       action: set
+  #add. move to some sort of seperate file
+  mode_completed:
+    number_of_modes_completed:
+      int: 1
+      action: add
+    score: 10000*current_player.number_of_modes_completed

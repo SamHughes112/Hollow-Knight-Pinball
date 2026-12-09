@@ -1,0 +1,35 @@
+mode:
+  start_events: start_mode_false_knight_stun
+  stop_events: stop_mode_false_knight_stun
+  priority: 301
+
+event_player:
+  false_knight_damage_hit{current_player.false_knight_health == 0}:
+    - mode_completed
+    - stop_mode_false_knight_attack
+    - stop_mode_false_knight_controller
+    - stop_mode_false_knight_stun
+  timer_false_knight_stun_timer_complete:
+    - stop_mode_false_knight_stun
+    - start_mode_false_knight_attack
+
+variable_player:
+  mode_false_knight_stun_started:
+    score: 15000
+  false_knight_damage_hit:
+    score: 50000
+    false_knight_health:
+      int: -1
+      action: add
+
+timers:
+  false_knight_stun_timer:
+    end_value: 1
+    tick_interval: 20s
+    start_running: true
+    restart_on_complete: true
+    control_events:
+      - event: flipper_cradle
+        action: stop
+      - event: flipper_cradle_release
+        action: start

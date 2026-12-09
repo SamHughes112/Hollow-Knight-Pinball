@@ -6,11 +6,10 @@ mode:
   priority: 300
   code: mpf.modes.carousel.code.carousel.Carousel
 
-#Still need to do GMC with time shots remaining and background
-
 slide_player:
   mode_travel_dirtmouth_to_frogotten_crossroads_started: travel_dirtmouth_to_frogotten_crossroads
 
+#add. make this shot and shot group allong with some other common ones into a seperate mode file
 shots:
   ramp_travel_dirtmouth_to_frogotten_crossroads:
     switch: s_ramp
@@ -20,7 +19,7 @@ shots:
     switch: s_left_orbit
 
 shot_groups:
-  travel:
+  false_knight_damage:
     shots: ramp_travel_dirtmouth_to_frogotten_crossroads, right_orbit_travel_dirtmouth_to_frogotten_crossroads, left_orbit_travel_dirtmouth_to_frogotten_crossroads
 
 variable_player:
@@ -56,10 +55,12 @@ event_player:
   timer_travel_end_timer_complete:
     - stop_mode_travel_dirtmouth_to_frogotten_crossroads
   travel_hit{current_player.travel_progress == 2 and current_player.dirtmouth_active == 1}:
+    - mode_completed
     - stop_mode_travel_dirtmouth_to_frogotten_crossroads
     - start_mode_frogotten_crossroads
     - stop_mode_dirtmouth
   travel_hit{current_player.travel_progress == 2 and current_player.frogotten_crossroads_active == 1}:
+    - mode_completed
     - stop_mode_travel_dirtmouth_to_frogotten_crossroads
     - stop_mode_frogotten_crossroads
     - start_mode_dirtmouth

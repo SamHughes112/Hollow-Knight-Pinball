@@ -1,0 +1,45 @@
+mode:
+  start_events: start_mode_false_knight_attack
+  stop_events: stop_mode_false_knight_attack
+  priority: 301
+
+#add. Needs dealing damage and stun built in
+#add. add scoring to attack and stun modes
+#add. add a stun slide to that mode
+#add. only allow to play if not already complete
+
+event player:
+  false_knight_damage_hit{current_player.false_knight_armor == 0}:
+    - stop_mode_false_knight_attack
+    - start_mode_false_knight_stun
+  timer_false_knight_attack_timer_complete{current_player.masks == 0}:
+    - stop_mode_false_knight_stun
+    - stop_mode_false_knight_controller
+    - stop_mode_false_knight_attack
+
+variable_player:
+  false_knight_damage_hit{current_player.false_knight_armor > 0}:
+    false_knight_armor:
+      int: -1
+      action: add
+    score: 10000
+  mode_false_knight_attack_started:
+    false_knight_armor:
+      int: 1
+      action: set
+  timer_false_knight_attack_timer_complete:
+    masks:
+      int: -1
+      action: add
+
+timers:
+  false_knight_attack_timer:
+    end_value: 1
+    tick_interval: 20s
+    start_running: true
+    restart_on_complete: true
+    control_events:
+      - event: flipper_cradle
+        action: stop
+      - event: flipper_cradle_release
+        action: start

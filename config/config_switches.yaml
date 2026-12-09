@@ -8,7 +8,7 @@ switches:
     number: 0-0-2 #temp
     tags: right_flipper
 
-#Trough switches will have to be reworked
+#add.Trough switches will have to be reworked
   s_trough_1:
     number: 0-0-3 #temp
   s_trough_2:
@@ -18,7 +18,7 @@ switches:
   s_plunger_lane:
    number: 0-0-10 #temp
 
-#Other playfield switches will need more info once I am building them out
+#add.Other playfield switches will need more info once I am building them out
 
   s_right_outlane:
     number: 0-0-11 #temp

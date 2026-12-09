@@ -10,6 +10,7 @@ variable_player:
     mode_active:
       int: 1
       action: set
+    score: 15000
 
 sound_player:
   mode_false_knight_controller_started:
@@ -20,4 +21,29 @@ sound_player:
 slide_player:
   mode_false_knight_controller_started: false_knight_controller
 
-#Three more "modes" need to be implemented attack, armor, and damage as well as a finishing clip
+event_player:
+  mode_false_knight_controller_started:
+    - start_mode_false_knight_attack
+
+shots:
+  false_knight_front_left_target:
+    switch: s_front_left_target
+  false_knight_front_middle_target:
+    switch: s_front_middle_target
+  false_knight_front_right_target:
+    switch: s_front_right_target
+  false_knight_back_left_target:
+    switch: s_back_left_target
+  false_knight_back_middle_left_target:
+    switch: s_back_middle_left_target
+  false_knight_back_middle_right_target:
+    switch: s_back_middle_right_target
+  false_knight_back_right_target:
+    switch: s_back_right_target
+  #Might need to add the top playfield target to both this and the shot group
+
+shot_groups:
+  false_knight_damage:
+    shots: false_knight_front_left_target, false_knight_front_middle_target, false_knight_front_right_target, false_knight_back_left_target, false_knight_back_middle_left_target, false_knight_back_middle_right_target, false_knight_back_right_target
+
+#add. Needs an attack mode and a stun mode
