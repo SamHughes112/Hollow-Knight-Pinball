@@ -9,7 +9,7 @@ mode:
 #add. only allow to play if not already complete
 
 event player:
-  false_knight_damage_hit{current_player.false_knight_armor == 0}:
+  targets_hit{current_player.false_knight_armor == 0}:
     - stop_mode_false_knight_attack
     - start_mode_false_knight_stun
   timer_false_knight_attack_timer_complete{current_player.masks == 0}:
@@ -18,7 +18,7 @@ event player:
     - stop_mode_false_knight_attack
 
 variable_player:
-  false_knight_damage_hit{current_player.false_knight_armor > 0}:
+  ftargets_hit{current_player.false_knight_armor > 0}:
     false_knight_armor:
       int: -1
       action: add

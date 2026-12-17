@@ -43,6 +43,7 @@ flippers:
     activation_switch: s_right_flipper
     tags: right_flipper
 
+#add. all modes need to be in here
 modes:
   - attract
   - base
@@ -58,6 +59,9 @@ modes:
   - pop_bumper
   - dirtmouth
   - false_knight_controller
+  - false_knight_attack
+  - false_knight_stun
+  - shot_grouper
   - frogotten_crossroads
   - travel_dirtmouth_to_frogotten_crossroads
   - carousel_mode_select
@@ -66,6 +70,7 @@ modes:
 opp:
    ports: /dev/cu.usbmodem4E7B377B48001, /dev/cu.usbmodem5678485D30001 #changes based on computer
 
+#add. keep and eye on this
 #Get rid of this when pushing to the game
 #virtual_platform_start_active_switches:
 #  - s_trough_1

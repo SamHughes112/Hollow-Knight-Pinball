@@ -14,16 +14,17 @@ shots:
     switch: s_front_right_target
   back_left_target:
     switch: s_back_left_target
-  bakc_middle_left_target:
+  back_middle_left_target:
     switch: s_back_middle_left_target
   back_middle_right_target:
     switch: s_back_middle_right_target
   back_right_target:
     switch: s_back_right_target
+  #add. might need to add the top playfield target to this
 
 shot_groups:
   targets:
-    shots: front_left_target, front_middle_target, front_right_target, back_left_target, bakc_middle_left_target, back_middle_right_target, back_right_target
+    shots: front_left_target, front_middle_target, front_right_target, back_left_target, back_middle_left_target, back_middle_right_target, back_right_target
 
 variable_player:
   targets_hit:

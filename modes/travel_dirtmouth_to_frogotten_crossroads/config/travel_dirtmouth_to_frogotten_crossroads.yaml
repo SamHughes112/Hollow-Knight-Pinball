@@ -19,7 +19,7 @@ shots:
     switch: s_left_orbit
 
 shot_groups:
-  false_knight_damage:
+  travel:
     shots: ramp_travel_dirtmouth_to_frogotten_crossroads, right_orbit_travel_dirtmouth_to_frogotten_crossroads, left_orbit_travel_dirtmouth_to_frogotten_crossroads
 
 variable_player:

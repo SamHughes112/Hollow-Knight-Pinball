@@ -1,0 +1,9 @@
+#config_version=6
+
+mode:
+  #add. make this mode actually start
+  start_events: start_mode_shot_grouper
+  stop_events: stop_mode_shot_grouper
+  priority: 250
+
+  #add. finish goin through the modes and get all of the groups in here
