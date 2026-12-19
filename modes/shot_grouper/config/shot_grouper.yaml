@@ -1,0 +1,27 @@
+#config_version=6
+
+mode:
+  #add. make this mode actually start
+  start_events: start_mode_shot_grouper
+  stop_events: stop_mode_shot_grouper
+  priority: 240
+
+shots:
+  vuk_lock:
+    switch: s_vuk
+  saucer_lock: 
+    switch: s_saucer
+  ramp_travel:
+    switch: s_ramp
+  right_orbit_travel:
+    switch: s_right_orbit
+  left_orbit_travel:
+    switch: s_left_orbit
+
+shot_groups:
+  locks: 
+    shots: vuk_lock, saucer_lock
+  travel:
+    shots: ramp_travel, right_orbit_travel, left_orbit_travel
+
+  #add. finish going through the modes and get all of the groups in here

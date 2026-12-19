@@ -7,12 +7,16 @@ mode:
 
 #add. All modes that run out of masks need to be put here including all of their sub modes
 event_player:
-  mask_update_hit{current_player.masks <= 0}:
+  player_masks{current_player.masks <= 0}:
     - stop_mode_false_knight_controller
 
+slide_player:
+  player_masks:
+    base:
+      action: update
 
 variable_player:
-  mask_update_hit{current_player.masks <= 0 and current_player.mode_active == 0}:
+  player_masks{current_player.masks <= 0 and current_player.mode_active == 0}:
     masks:
       int: 1
       action: set  

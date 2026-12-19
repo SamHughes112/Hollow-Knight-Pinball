@@ -1,0 +1,115 @@
+2026-12-19 06:31:54,317 : INFO : root : Loading config.
+2026-12-19 06:31:54,317 : INFO : root : Raw command line: -X
+2026-12-19 06:31:54,319 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-19 06:31:54,319 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/92f7f295141fbdde09e201e7fd0f1349.mpf_cache
+2026-12-19 06:31:54,353 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/7b77bdcd1da4c54cc720d492bab55a0d.mpf_cache
+2026-12-19 06:31:54,353 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/501e18c1625d42f1ba9bf53b020c49c5.mpf_cache
+2026-12-19 06:31:54,353 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/7b77bdcd1da4c54cc720d492bab55a0d.mpf_cache
+2026-12-19 06:31:54,353 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/dda6f4da00898f9f0a4796a41d9a2ef0.mpf_cache
+2026-12-19 06:31:54,354 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/522fc819f659907ecbd91e12554f307a.mpf_cache
+2026-12-19 06:31:54,354 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/05e9cee2d62266bbcd3eb3df28f11ba0.mpf_cache
+2026-12-19 06:31:54,354 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/a751b7622f38b4d73d2da25b66d734b1.mpf_cache
+2026-12-19 06:31:54,355 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/515d12d22bfc89771946156b9f4733e7.mpf_cache
+2026-12-19 06:31:54,355 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/3db5df4db04e3e0d951f803bb6fa84e6.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/3572cafb19834c572118c1dfbec55588.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/39b20d9bce0c2f44f75a85f57a0d45f4.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/189edcb2679eb1788c8ca3be3e29f2f1.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/f00019ffccce993d2850c9d82b9dc44e.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/14560612c17bb039b05632d29f192033.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/1b88d79160cc8850354d058f9a270569.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/db143814423fb474166c86cac053d40c.mpf_cache
+2026-12-19 06:31:54,357 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/bfef0d737dae8a5c9288b81ff002a04c.mpf_cache
+2026-12-19 06:31:54,358 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/009eb4edb7b07c7c61ded90cc72a0d76.mpf_cache
+2026-12-19 06:31:54,358 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/8f85d67dcd32d74dc90770f4f6a3f21d.mpf_cache
+2026-12-19 06:31:54,359 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/77ecd758607ea296c19f456a8642983d.mpf_cache
+2026-12-19 06:31:54,359 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/7c3641fae2b7003d26f031771405f733.mpf_cache
+2026-12-19 06:31:54,359 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/fb7f263f29c0f8af46e6dfce6099ce86.mpf_cache
+2026-12-19 06:31:54,359 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/8ec02d334e515a6774c1da6355f69b0a.mpf_cache
+2026-12-19 06:31:54,360 : INFO : Machine : Mission Pinball Framework Core Engine v0.81.0
+2026-12-19 06:31:54,360 : INFO : Machine : Command line arguments: {'no_load_cache': False, 'create_config_cache': True, 'bcp': True, 'configfile': ['config.yaml'], 'echo_args': True, 'force_assets_load': False, 'platform_integration_test': False, 'jsonlogging': False, 'logfile': 'logs/2026-12-19-06-31-54-mpf-Mac.lan.log', 'pause': False, 'production': False, 'text_ui': True, 'loglevel': 15, 'consoleloglevel': 20, 'force_platform': 'smart_virtual', 'syslog_address': None, 'full_logfile_path': '/Users/samhughes/Desktop/Hollow-Knight-Pinball/logs/2026-12-19-06-31-54-mpf-Mac.lan.log'}
+2026-12-19 06:31:54,360 : INFO : Machine : MPF path: /Users/samhughes/mpf/lib/python3.13/site-packages/mpf
+2026-12-19 06:31:54,360 : INFO : Machine : Machine path: /Users/samhughes/Desktop/Hollow-Knight-Pinball
+2026-12-19 06:31:54,360 : INFO : Machine : Platform: darwin
+2026-12-19 06:31:54,360 : INFO : Machine : Python executable location: /Users/samhughes/mpf/bin/python3.13
+2026-12-19 06:31:54,360 : INFO : Machine : Python version: 3.13.2 (64-bit)
+2026-12-19 06:31:54,360 : INFO : Machine : Initializing MPF...
+2026-12-19 06:31:54,389 : INFO : EventManager : Event: ======'machine_var_credits_string'====== Args={'value': 'FREE PLAY', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,398 : INFO : EventManager : Event: ======'machine_var_master_volume'====== Args={'value': 0.5, 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,398 : INFO : EventManager : Event: ======'machine_var_player1_score'====== Args={'value': 3327500, 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,398 : INFO : EventManager : Event: ======'machine_var_mpf_version'====== Args={'value': 'Mission Pinball Framework v0.81.0', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,398 : INFO : EventManager : Event: ======'machine_var_mpf_extended_version'====== Args={'value': 'Mission Pinball Framework v0.81.0, Config version:6, Show version: 6, BCP version:1.1', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,398 : INFO : EventManager : Event: ======'machine_var_python_version'====== Args={'value': '3.13.2', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,410 : INFO : EventManager : Event: ======'machine_var_platform'====== Args={'value': 'macOS-26.5.2-arm64-arm-64bit-Mach-O', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,410 : INFO : EventManager : Event: ======'machine_var_platform_system'====== Args={'value': 'Darwin', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,410 : INFO : EventManager : Event: ======'machine_var_platform_release'====== Args={'value': '25.5.0', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,410 : INFO : EventManager : Event: ======'machine_var_platform_version'====== Args={'value': 'Darwin Kernel Version 25.5.0: Tue Jun  9 22:19:21 PDT 2026; root:xnu-12377.121.10~1/RELEASE_ARM64_T8122', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,410 : INFO : EventManager : Event: ======'machine_var_platform_machine'====== Args={'value': 'arm64', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,410 : INFO : EventManager : Event: ======'machine_var_log_file_path'====== Args={'value': '/Users/samhughes/Desktop/Hollow-Knight-Pinball/logs/2026-12-19-06-31-54-mpf-Mac.lan.log', 'prev_value': None, 'change': True}
+2026-12-19 06:31:54,410 : INFO : EventManager : Event: ======'init_phase_1'====== Args={}
+2026-12-19 06:31:54,421 : INFO : EventManager : Event: ======'init_phase_2'====== Args={}
+2026-12-19 06:31:54,421 : INFO : SwitchController : Found active switch: ('0-0-3', <Platform.SmartVirtual>) <switch.s_trough_1>
+2026-12-19 06:31:54,421 : INFO : SwitchController : Found active switch: ('0-0-8', <Platform.SmartVirtual>) <switch.s_trough_2>
+2026-12-19 06:31:54,421 : INFO : SwitchController : Found active switch: ('0-0-9', <Platform.SmartVirtual>) <switch.s_trough_3>
+2026-12-19 06:31:54,423 : ERROR : asyncio : Exception in callback EventManager._queue_task_done()
+handle: <Handle EventManager._queue_task_done()>
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.13/lib/python3.13/asyncio/events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/events.py", line 798, in _queue_task_done
+    future.result()
+    ~~~~~~~~~~~~~^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/events.py", line 711, in _run_handlers_sequential
+    handler.callback(queue=queue, **merged_kwargs)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/mode_controller.py", line 97, in initialize_modes
+    item.method(config=mode.config[item.config_section],
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                mode_path=mode.path,
+                ^^^^^^^^^^^^^^^^^^^^
+                mode=mode,
+                ^^^^^^^^^^
+                root_config_dict=mode.config,
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                **item.kwargs)
+                ^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/config_player.py", line 150, in process_mode_config
+    config = self.validate_config(config)
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/config_player.py", line 113, in validate_config
+    validated_config[event] = self.validate_config_entry(settings, event)
+                              ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/config_players/device_config_player.py", line 56, in validate_config_entry
+    raise e
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/config_players/device_config_player.py", line 52, in validate_config_entry
+    self._validate_config_item(device, device_settings))
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/config_players/sound_player.py", line 24, in _validate_config_item
+    device_settings = self.machine.config_validator.validate_config(
+        'sound_player', device_settings)
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/config_validator.py", line 163, in validate_config
+    return self._validate_config(config_spec, source, base_spec=base_spec, add_missing_keys=add_missing_keys,
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                                 validation_failure_info=validation_failure_info)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/config_validator.py", line 203, in _validate_config
+    processed_config[k] = self.validate_config_item(
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~^
+        this_spec[k], item=source[k],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        validation_failure_info=ValidationPath(validation_failure_info, k))
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/config_validator.py", line 242, in validate_config_item
+    return self.validate_item(item, validation, validation_failure_info)
+           ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/config_validator.py", line 698, in validate_item
+    return self.validator_list[validator](item, validation_failure_info=validation_failure_info, param=param)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/samhughes/mpf/lib/python3.13/site-packages/mpf/core/config_validator.py", line 389, in _validate_type_enum
+    raise self.validation_error(
+        item, validation_failure_info,
+        f'Entry "{item}" is not valid for enum. Valid values are: {str(param)}')
+mpf.exceptions.config_file_error.ConfigFileError: Config File Error in ConfigValidator: Failed to load config player mode_false_knight_controller_stopped:sounds with settings {'false_knight': {'action': 'stop', 'block': False, 'delay': None, 'bus': None, 'volume': None, 'ducking': {}, 'pan': None, 'loops': None, 'priority': None, 'start_at': None, 'fade_in': None, 'fade_out': None, 'about_to_finish_time': -1.0, 'max_queue_time': -1.0, 'events_when_played': [], 'events_when_stopped': [], 'events_when_looping': [], 'events_when_about_to_finish': [], 'key': None}, 'crossroads': {'action': 'start', 'block': False}} >> Config validation error: Entry sound_player:sound_player:action = "start" is not valid. Entry "start" is not valid for enum. Valid values are: play,replace,stop,stop_looping,load,unload Error Code: CFE-ConfigValidator-5 (https://missionpinball.org/latest/logs)
+2026-12-19 06:31:54,428 : INFO : Machine : Shutting down...
+2026-12-19 06:31:54,428 : INFO : EventManager : Event: ======'shutdown'====== Args={}
+2026-12-19 06:31:55,430 : ERROR : Machine : MPF Initialization was interrupted or aborted before completing.
+2026-12-19 06:31:55,431 : INFO : root : MPF run loop ended.

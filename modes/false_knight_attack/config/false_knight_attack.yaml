@@ -1,3 +1,5 @@
+#config_version=6
+
 mode:
   start_events: start_mode_false_knight_attack
   stop_events: stop_mode_false_knight_attack
@@ -8,7 +10,7 @@ mode:
 #add. add a stun slide to that mode
 #add. only allow to play if not already complete
 
-event player:
+event_player:
   targets_hit{current_player.false_knight_armor == 0}:
     - stop_mode_false_knight_attack
     - start_mode_false_knight_stun
@@ -18,7 +20,7 @@ event player:
     - stop_mode_false_knight_attack
 
 variable_player:
-  ftargets_hit{current_player.false_knight_armor > 0}:
+  targets_hit{current_player.false_knight_armor > 0}:
     false_knight_armor:
       int: -1
       action: add
