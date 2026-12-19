@@ -6,4 +6,61 @@ mode:
   stop_events: stop_mode_shot_grouper
   priority: 250
 
-  #add. finish goin through the modes and get all of the groups in here
+shots:
+  vuk_lock:
+    switch: s_vuk
+  saucer_lock: 
+    switch: s_saucer
+  ramp_travel:
+    switch: s_ramp
+  right_orbit_travel:
+    switch: s_right_orbit
+  left_orbit_travel:
+    switch: s_left_orbit
+    lane_to_pop_mask:
+    switch: s_lane_to_pop
+  left_orbit_mask:
+    switch: s_left_orbit
+  ramp_mask:
+    switch: s_ramp
+  right_orbit_mask:
+    switch: s_right_orbit
+  saucer_mask:
+    switch: s_saucer
+  front_left_target_mask:
+    switch: s_front_left_target
+  front_middle_target_mask:
+    switch: s_front_middle_target
+  front_right_target_mask:
+    switch: s_front_right_target
+  back_left_target_mask:
+    switch: s_back_left_target
+  back_middle_left_target_mask:
+    switch: s_back_middle_left_target
+  back_middle_right_target_mask:
+    switch: s_back_middle_right_target
+  back_right_target_mask:
+    switch: s_back_right_target
+
+shot_groups:
+  locks: 
+    shots: vuk_lock, saucer_lock
+  travel:
+    shots: ramp_travel, right_orbit_travel, left_orbit_travel
+  mask_update:
+  #add. update with a little more switches, will also need in the secion above for declaring shots
+    shots:
+      - lane_to_pop_mask
+      - left_orbit_mask
+      - ramp_mask
+      - right_orbit_mask
+      - saucer_mask
+      - front_left_target_mask
+      - front_middle_target_mask
+      - front_right_target_mask
+      - back_left_target_mask
+      - back_middle_left_target_mask
+      - back_middle_right_target_mask
+      - back_right_target_mask
+
+  #add. finish going through the modes and get all of the groups in here

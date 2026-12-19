@@ -22,6 +22,7 @@ event_player:
     - start_mode_pop_bumper
     - start_mode_dirtmouth
     - start_mode_mask_controller
+    - start_mode_shot_grouper
 
   #add. Every mode needs to stop here
   mode_base_will_stop:
@@ -62,7 +63,6 @@ sound_player:
   mode_frogotten_crossroads_stopped:
     crossroads:
       action: stop
-
 
 variable_player:
   mode_dirtmouth_stopped:

@@ -9,19 +9,6 @@ mode:
 slide_player:
   mode_travel_dirtmouth_to_frogotten_crossroads_started: travel_dirtmouth_to_frogotten_crossroads
 
-#add. make this shot and shot group allong with some other common ones into a seperate mode file
-shots:
-  ramp_travel_dirtmouth_to_frogotten_crossroads:
-    switch: s_ramp
-  right_orbit_travel_dirtmouth_to_frogotten_crossroads:
-    switch: s_right_orbit
-  left_orbit_travel_dirtmouth_to_frogotten_crossroads:
-    switch: s_left_orbit
-
-shot_groups:
-  travel:
-    shots: ramp_travel_dirtmouth_to_frogotten_crossroads, right_orbit_travel_dirtmouth_to_frogotten_crossroads, left_orbit_travel_dirtmouth_to_frogotten_crossroads
-
 variable_player:
   mode_travel_dirtmouth_to_frogotten_crossroads_started:
     travel_progress:
