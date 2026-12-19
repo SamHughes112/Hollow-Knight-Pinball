@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://brs2kmbym0hfv"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_hw0uj"]
+[ext_resource type="Texture2D" uid="uid://c7eu0r2hv8jdw" path="res://godot_assets/False Knight/false_knight_stun.JPG" id="2_g7h4m"]
+
+[node name="false_knight_stun" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_hw0uj")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="FalseKnightStun" type="Sprite2D" parent="."]
+position = Vector2(781, 403)
+scale = Vector2(1.9020833, 1.9145836)
+texture = ExtResource("2_g7h4m")

@@ -5,6 +5,9 @@ mode:
   stop_events: stop_mode_false_knight_stun
   priority: 301
 
+slide_player:
+  mode_false_knight_stun_started: false_knight_stun
+
 event_player:
   targets_hit{current_player.false_knight_health == 0}:
     - mode_completed

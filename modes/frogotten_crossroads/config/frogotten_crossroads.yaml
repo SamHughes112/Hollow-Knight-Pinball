@@ -16,6 +16,10 @@ sound_player:
     crossroads:
       bus: music
       loops: -1
+  mode_false_knight_controller_stopped:
+    crossroads:
+      bus: music
+      loops: -1
 
 variable_player:
   mode_frogotten_crossroads_started:

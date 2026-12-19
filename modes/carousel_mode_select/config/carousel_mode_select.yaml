@@ -9,8 +9,8 @@ mode:
 
 mode_settings:
   selectable_items:
-    - travel_dirtmouth_to_frogotten_crossroads{current_player.dirtmouth_active == 1 or current_player.frogotten_crossroads_active == 1}
     - false_knight_controller{current_player.frogotten_crossroads_active == 1}
+    - travel_dirtmouth_to_frogotten_crossroads{current_player.dirtmouth_active == 1 or current_player.frogotten_crossroads_active == 1}
     - leave
   select_item_events: flipper_cancel
   next_item_events: s_right_flipper_active
@@ -28,4 +28,5 @@ event_player:
   carousel_item_selected{item == 'false_knight_controller'}: 
     - start_mode_false_knight_controller
     - stop_mode_carousel_mode_select
-  carousel_item_selected{item == 'leave'}: stop_mode_carousel_mode_select
+  carousel_item_selected{item == 'leave'}: 
+    - stop_mode_carousel_mode_select

@@ -60,10 +60,6 @@ sound_player:
   mode_false_knight_controller_stopped:
     false_knight:
       action: stop
-    #add. get this to actually resume the music
-    crossroads:
-      bus: music
-      loops: -1
   mode_frogotten_crossroads_stopped:
     crossroads:
       action: stop
