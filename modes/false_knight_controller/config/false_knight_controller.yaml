@@ -11,6 +11,9 @@ variable_player:
       int: 1
       action: set
     score: 15000
+    false_knight_health:
+      int: 5
+      action: set
 
 sound_player:
   mode_false_knight_controller_started:

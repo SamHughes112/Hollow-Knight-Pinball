@@ -50,3 +50,5 @@ player_vars:
     initial_value: 5
   false_knight_armor:
     initial_value: 1
+  false_knight_completed:
+    initial_value: 0

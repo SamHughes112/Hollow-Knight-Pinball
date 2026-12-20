@@ -9,7 +9,7 @@ mode:
 
 mode_settings:
   selectable_items:
-    - false_knight_controller{current_player.frogotten_crossroads_active == 1}
+    - false_knight_controller{current_player.frogotten_crossroads_active == 1 and current_player.false_knight_completed == 0}
     - travel_dirtmouth_to_frogotten_crossroads{current_player.dirtmouth_active == 1 or current_player.frogotten_crossroads_active == 1}
     - leave
   select_item_events: flipper_cancel

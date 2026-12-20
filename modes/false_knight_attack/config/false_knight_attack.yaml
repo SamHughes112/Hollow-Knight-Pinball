@@ -5,11 +5,6 @@ mode:
   stop_events: stop_mode_false_knight_attack
   priority: 301
 
-#add. Needs dealing damage and stun built in
-#add. add scoring to attack and stun modes
-#add. add a stun slide to that mode
-#add. only allow to play if not already complete
-
 event_player:
   targets_hit{current_player.false_knight_armor == 0}:
     - stop_mode_false_knight_attack

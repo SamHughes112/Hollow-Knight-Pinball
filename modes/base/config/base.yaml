@@ -73,6 +73,9 @@ variable_player:
     mode_active:
       int: 0
       action: set
+    false_knight_completed:
+      int: 1
+      action: set
     #add. add the code here for enabeling vengfull spirit
   mode_lane_to_pop_stopped:
     lane_to_pop_active:
