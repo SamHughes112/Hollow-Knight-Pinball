@@ -1,0 +1,22 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_soul_controller
+  stop_events: stop_mode_soul_controller
+  priority: 120
+
+variable_player:
+  #add. change this to something better based off my rules dock
+  pop_bumper_hit:
+    soul{current_player.soul < current_player.max_soul}:
+      int: 1
+      action: add
+
+slide_player:
+  #add. this needs to be the same as about
+  pop_bumper_hit:
+    base:
+      action: update
+
+#add. ways to expend the soul in here
+#add. fix the visuals for this feature too

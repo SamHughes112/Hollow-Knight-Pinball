@@ -44,28 +44,30 @@ flippers:
     tags: right_flipper
 
 #add. all modes need to be in here
+#add. alphabatize this
 modes:
   - attract
   - base
-  - right_orbit
-  - slingshots
-  - lanes
-  - vuk
-  - ramp
-  - left_orbit
-  - lane_to_pop
-  - saucer
-  - targets
-  - pop_bumper
-  - dirtmouth
-  - false_knight_controller
-  - false_knight_attack
-  - false_knight_stun
-  - shot_grouper
-  - frogotten_crossroads
-  - travel_dirtmouth_to_frogotten_crossroads
   - carousel_mode_select
+  - dirtmouth
+  - false_knight_attack
+  - false_knight_controller
+  - false_knight_stun
+  - frogotten_crossroads
+  - lane_to_pop
+  - lanes
+  - left_orbit
   - mask_controller
+  - pop_bumper
+  - ramp
+  - right_orbit
+  - saucer
+  - shot_grouper
+  - slingshots
+  - soul_controller
+  - targets
+  - travel_dirtmouth_to_frogotten_crossroads
+  - vuk
 
 #opp:
 #   ports: /dev/cu.usbmodem4E7B377B48001, /dev/cu.usbmodem5678485D30001 #changes based on computer

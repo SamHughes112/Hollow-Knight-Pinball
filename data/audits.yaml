@@ -1,29 +1,34 @@
 events:
   game_ended: 7
-  game_started: 192
+  game_started: 194
 missing_switches:
-  s_back_left_target: 64
-  s_back_middle_left_target: 20
-  s_back_middle_right_target: 20
-  s_back_right_target: 154
-  s_bottom_left_slingshot: 17
-  s_bottom_right_slingshot: 151
-  s_front_middle_target: 3
-  s_front_right_target: 4
-  s_lane_to_pop: 24
-  s_left_inlane: 20
-  s_left_outlane: 161
-  s_pop_bumper: 17
-  s_ramp: 19
-  s_right_inlane: 19
-  s_right_orbit: 46
-  s_right_outlane: 161
-  s_start: 18
-  s_top_left_slingshot: 17
-  s_top_right_slingshot: 149
-  s_trough_1: 13
-  s_trough_2: 179
-  s_trough_3: 13
+  s_back_left_target: 66
+  s_back_middle_left_target: 22
+  s_back_middle_right_target: 22
+  s_back_right_target: 156
+  s_bottom_left_slingshot: 19
+  s_bottom_right_slingshot: 153
+  s_front_left_target: 2
+  s_front_middle_target: 5
+  s_front_right_target: 6
+  s_lane_to_pop: 26
+  s_left_flipper: 2
+  s_left_inlane: 22
+  s_left_orbit: 2
+  s_left_outlane: 163
+  s_ramp: 21
+  s_right_flipper: 2
+  s_right_inlane: 21
+  s_right_orbit: 48
+  s_right_outlane: 163
+  s_saucer: 2
+  s_start: 20
+  s_top_left_slingshot: 19
+  s_top_right_slingshot: 151
+  s_trough_1: 15
+  s_trough_2: 181
+  s_trough_3: 15
+  s_vuk: 2
 player:
   score:
     average: 289454
@@ -60,7 +65,7 @@ shots:
   left_orbit_travel: 93
   left_orbit_travel_dirtmouth_to_frogotten_crossroads: 96
   left_outlane: 5
-  pop_bumper: 28
+  pop_bumper: 53
   ramp: 81
   ramp_mask: 3
   ramp_travel_dirtmouth_to_frogotten_crossroads: 10
@@ -94,8 +99,8 @@ switches:
   s_left_inlane: 10
   s_left_orbit: 282
   s_left_outlane: 6
-  s_plunger_lane: 373
-  s_pop_bumper: 28
+  s_plunger_lane: 375
+  s_pop_bumper: 53
   s_ramp: 83
   s_right_flipper: 391
   s_right_inlane: 16

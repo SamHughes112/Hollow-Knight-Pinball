@@ -10,41 +10,43 @@ mode:
 
 event_player:
   mode_base_started:
-    - start_mode_right_orbit
-    - start_mode_slingshots
-    - start_mode_lanes
-    - start_mode_vuk
-    - start_mode_ramp
-    - start_mode_left_orbit
-    - start_mode_lane_to_pop
-    - start_mode_saucer
-    - start_mode_targets
-    - start_mode_pop_bumper
     - start_mode_dirtmouth
+    - start_mode_lane_to_pop
+    - start_mode_lanes
+    - start_mode_left_orbit
     - start_mode_mask_controller
+    - start_mode_pop_bumper
+    - start_mode_ramp
+    - start_mode_right_orbit
+    - start_mode_saucer
     - start_mode_shot_grouper
+    - start_mode_slingshots
+    - start_mode_soul_controller
+    - start_mode_targets
+    - start_mode_vuk
 
-  #add. Every mode needs to stop here
+  #add. Every mode needs to stop here and alphabatize
   mode_base_will_stop:
-    - stop_mode_right_orbit
-    - stop_mode_slingshots
-    - stop_mode_lanes
-    - stop_mode_vuk
-    - stop_mode_ramp
-    - stop_mode_left_orbit
-    - stop_mode_lane_to_pop
-    - stop_mode_saucer
-    - stop_mode_targets
-    - stop_mode_pop_bumper
+    - stop_mode_carousel_mode_select
     - stop_mode_dirtmouth
-    - stop_mode_false_knight_controller
     - stop_mode_false_knight_attack
+    - stop_mode_false_knight_controller
     - stop_mode_false_knight_stun
     - stop_mode_frogotten_crossroads
-    - stop_mode_travel_dirtmouth_to_frogotten_crossroads
-    - stop_mode_carousel_mode_select
+    - stop_mode_lane_to_pop
+    - stop_mode_lanes
+    - stop_mode_left_orbit
     - stop_mode_mask_controller
+    - stop_mode_pop_bumper
+    - stop_mode_ramp
+    - stop_mode_right_orbit
+    - stop_mode_saucer
     - stop_mode_shot_grouper
+    - stop_mode_slingshots
+    - stop_mode_soul_controller
+    - stop_mode_targets
+    - stop_mode_travel_dirtmouth_to_frogotten_crossroads
+    - stop_mode_vuk
 
 slide_player:
   mode_base_started: base
