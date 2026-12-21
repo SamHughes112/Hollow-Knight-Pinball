@@ -10,9 +10,20 @@ variable_player:
     soul{current_player.soul < current_player.max_soul}:
       int: 1
       action: add
+  atempt_heal{current_player.soul >= 3}:
+    score: 5000
+    masks:
+      int: 1
+      action: add
+    soul:
+      int: -3
+      action: add 
 
 slide_player:
   gain_soul:
+    base:
+      action: update
+  attempt_heal:
     base:
       action: update
 
