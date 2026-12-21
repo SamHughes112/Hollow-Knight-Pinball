@@ -10,7 +10,7 @@ mode_settings:
   selectable_items:
     - title
     - map
-    - credits
+    - player_credits
     - mpf_and_cobrapin_logo
     - team_cherry
     - last_scores_1p{machine.player1_score and not machine.player2_score}

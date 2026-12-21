@@ -19,4 +19,5 @@ slide_player:
       action: update
 
 #add. ways to expend the soul in here
+#add. add spells somewhere so that they can be accsess from everywhere maybe a lock with mode_activated like just make it a plunge ball into plau
 #add. fix the visuals for this feature too
