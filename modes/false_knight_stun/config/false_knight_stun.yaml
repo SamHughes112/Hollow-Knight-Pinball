@@ -17,6 +17,8 @@ event_player:
   timer_false_knight_stun_timer_complete:
     - stop_mode_false_knight_stun
     - start_mode_false_knight_attack
+  targets_hit:
+    - gain_soul
 
 variable_player:
   mode_false_knight_stun_started:

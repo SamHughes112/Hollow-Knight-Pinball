@@ -6,15 +6,13 @@ mode:
   priority: 120
 
 variable_player:
-  #add. change this to something better based off my rules dock
-  pop_bumper_hit:
+  gain_soul:
     soul{current_player.soul < current_player.max_soul}:
       int: 1
       action: add
 
 slide_player:
-  #add. this needs to be the same as about
-  pop_bumper_hit:
+  gain_soul:
     base:
       action: update
 
