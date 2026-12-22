@@ -15,8 +15,21 @@ slide_player:
     base:
       action: update
 
+sound_player:
+  deal_damage_to_player{current_player.mode_active == 1}:
+    player_damaged:
+      bus: effects
+
 variable_player:
   player_masks{current_player.masks <= 0 and current_player.mode_active == 0}:
     masks:
       int: 1
       action: set
+  player_mode_active{current_player.masks <= 0 and current_player.mode_active == 0}:
+    masks:
+      int: 1
+      action: set
+  deal_damage_to_player:
+    masks:
+      int: -1
+      action: add

@@ -13,6 +13,13 @@ event_player:
     - stop_mode_false_knight_stun
     - stop_mode_false_knight_controller
     - stop_mode_false_knight_attack
+  timer_false_knight_attack_timer_complete:
+    - deal_damage_to_player
+
+sound_player:
+  targets_hit:
+    false_knight_armour_hit:
+      bus: effects
 
 variable_player:
   targets_hit{current_player.false_knight_armor > 0}:
@@ -24,10 +31,6 @@ variable_player:
     false_knight_armor:
       int: 1
       action: set
-  timer_false_knight_attack_timer_complete:
-    masks:
-      int: -1
-      action: add
 
 timers:
   false_knight_attack_timer:

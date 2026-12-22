@@ -1,0 +1,12 @@
+2026-12-22 10:18:39,207 : INFO : root : Loading config.
+2026-12-22 10:18:39,207 : INFO : root : Raw command line: -X
+2026-12-22 10:18:39,209 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-22 10:18:39,209 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/92f7f295141fbdde09e201e7fd0f1349.mpf_cache
+2026-12-22 10:18:39,239 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/7b77bdcd1da4c54cc720d492bab55a0d.mpf_cache
+2026-12-22 10:18:39,239 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/501e18c1625d42f1ba9bf53b020c49c5.mpf_cache
+2026-12-22 10:18:39,239 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/7b77bdcd1da4c54cc720d492bab55a0d.mpf_cache
+2026-12-22 10:18:39,239 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/dda6f4da00898f9f0a4796a41d9a2ef0.mpf_cache
+2026-12-22 10:18:39,239 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/fb7f263f29c0f8af46e6dfce6099ce86.mpf_cache
+2026-12-22 10:18:39,240 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/1b88d79160cc8850354d058f9a270569.mpf_cache
+2026-12-22 10:18:39,240 : WARNING : ConfigProcessor : Config file in cache changed: /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/false_knight_attack/config/false_knight_attack.yaml
+2026-12-22 10:18:39,240 : INFO : ConfigProcessor : Loading config from file /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/false_knight_attack/config/false_knight_attack.yaml.

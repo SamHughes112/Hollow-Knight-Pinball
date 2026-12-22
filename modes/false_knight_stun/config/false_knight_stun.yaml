@@ -20,6 +20,11 @@ event_player:
   targets_hit:
     - gain_soul
 
+sound_player:
+  targets_hit:
+    false_knight_health_hit:
+      bus: effects
+
 variable_player:
   mode_false_knight_stun_started:
     score: 15000
