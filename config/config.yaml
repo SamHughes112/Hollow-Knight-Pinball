@@ -54,6 +54,7 @@ modes:
   - false_knight_controller
   - false_knight_stun
   - frogotten_crossroads
+  - geo_controller
   - lane_to_pop
   - lanes
   - left_orbit
@@ -70,7 +71,7 @@ modes:
   - vuk
 
 #opp:
-#   ports: /dev/cu.usbmodem4E7B377B48001, /dev/cu.usbmodem5678485D30001 #changes based on computer
+#   ports: /dev/cu.usbmodem4E7B377B48001, /dev/cu.usbmodem5678485D30001 #changes based on computer this is for mac
 
 #add. keep and eye on this
 #Get rid of this when pushing to the game

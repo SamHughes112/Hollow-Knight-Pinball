@@ -22,6 +22,9 @@ shot_groups:
 variable_player:
   lanes_hit:
     score: 1100
+    geo:
+      int: 7
+      action: add
   mode_lanes_started:
     lanes_active:
       int: 1

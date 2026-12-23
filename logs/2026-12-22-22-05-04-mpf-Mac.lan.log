@@ -1,0 +1,30 @@
+2026-12-22 22:05:04,323 : INFO : root : Loading config.
+2026-12-22 22:05:04,323 : INFO : root : Raw command line: -X
+2026-12-22 22:05:04,325 : INFO : YamlMultifileConfigLoader : Machine config file #1: config.yaml
+2026-12-22 22:05:04,325 : WARNING : ConfigProcessor : Config file in cache changed: /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config.yaml
+2026-12-22 22:05:04,325 : INFO : ConfigProcessor : Loading config from file /Users/samhughes/mpf/lib/python3.13/site-packages/mpf/mpfconfig.yaml.
+2026-12-22 22:05:04,341 : INFO : ConfigProcessor : Loading config: /Users/samhughes/mpf/lib/python3.13/site-packages/mpf/mpfconfig.yaml
+2026-12-22 22:05:04,341 : INFO : ConfigProcessor : Loading config from file /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config.yaml.
+2026-12-22 22:05:04,343 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config.yaml
+2026-12-22 22:05:04,346 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config_switches.yaml
+2026-12-22 22:05:04,347 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config_coils.yaml
+2026-12-22 22:05:04,347 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config_lights.yaml
+2026-12-22 22:05:04,348 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config_ball_devices.yaml
+2026-12-22 22:05:04,350 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/config/config_player_variables.yaml
+2026-12-22 22:05:04,351 : INFO : ConfigProcessor : Config file cache created: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/92f7f295141fbdde09e201e7fd0f1349.mpf_cache
+2026-12-22 22:05:04,383 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/7b77bdcd1da4c54cc720d492bab55a0d.mpf_cache
+2026-12-22 22:05:04,383 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/501e18c1625d42f1ba9bf53b020c49c5.mpf_cache
+2026-12-22 22:05:04,383 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/7b77bdcd1da4c54cc720d492bab55a0d.mpf_cache
+2026-12-22 22:05:04,383 : WARNING : ConfigProcessor : Config file in cache changed: /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/base/config/base.yaml
+2026-12-22 22:05:04,383 : INFO : ConfigProcessor : Loading config from file /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/base/config/base.yaml.
+2026-12-22 22:05:04,385 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/base/config/base.yaml
+2026-12-22 22:05:04,385 : INFO : ConfigProcessor : Config file cache created: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/dda6f4da00898f9f0a4796a41d9a2ef0.mpf_cache
+2026-12-22 22:05:04,386 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/fb7f263f29c0f8af46e6dfce6099ce86.mpf_cache
+2026-12-22 22:05:04,386 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/1b88d79160cc8850354d058f9a270569.mpf_cache
+2026-12-22 22:05:04,386 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/bfef0d737dae8a5c9288b81ff002a04c.mpf_cache
+2026-12-22 22:05:04,386 : WARNING : ConfigProcessor : Config file in cache changed: /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/false_knight_controller/config/false_knight_controller.yaml
+2026-12-22 22:05:04,386 : INFO : ConfigProcessor : Loading config from file /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/false_knight_controller/config/false_knight_controller.yaml.
+2026-12-22 22:05:04,388 : INFO : ConfigProcessor : Loading config: /Users/samhughes/Desktop/Hollow-Knight-Pinball/modes/false_knight_controller/config/false_knight_controller.yaml
+2026-12-22 22:05:04,388 : INFO : ConfigProcessor : Config file cache created: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/db143814423fb474166c86cac053d40c.mpf_cache
+2026-12-22 22:05:04,388 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/009eb4edb7b07c7c61ded90cc72a0d76.mpf_cache
+2026-12-22 22:05:04,388 : INFO : ConfigProcessor : Loading config from cache: /var/folders/k0/j_dpx55x4kndbs36pl2nt9l00000gn/T/77ecd758607ea296c19f456a8642983d.mpf_cache

@@ -11,6 +11,7 @@ mode:
 event_player:
   mode_base_started:
     - start_mode_dirtmouth
+    - start_mode_geo_controller
     - start_mode_lane_to_pop
     - start_mode_lanes
     - start_mode_left_orbit
@@ -33,6 +34,7 @@ event_player:
     - stop_mode_false_knight_controller
     - stop_mode_false_knight_stun
     - stop_mode_frogotten_crossroads
+    - stop_mode_geo_controller
     - stop_mode_lane_to_pop
     - stop_mode_lanes
     - stop_mode_left_orbit

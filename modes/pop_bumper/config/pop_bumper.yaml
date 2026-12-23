@@ -12,6 +12,9 @@ shots:
 variable_player:
   pop_bumper_hit:
     score: 1110
+    geo:
+      int: 3
+      action: add
   mode_pop_bumper_started:
     pop_bumper_active: 
       int: 1

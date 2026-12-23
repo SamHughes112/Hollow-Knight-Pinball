@@ -12,6 +12,9 @@ shots:
 variable_player:
   ramp_hit:
     score: 5000
+    geo:
+      int: 10
+      action: add
   mode_ramp_started:
     ramp_active:  
       int: 1

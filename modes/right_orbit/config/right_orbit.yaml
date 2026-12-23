@@ -12,6 +12,9 @@ shots:
 variable_player:
   right_orbit_hit:
     score: 5000
+    geo:
+      int: 10
+      action: add
   mode_right_orbit_started:
     right_orbit_active: 
       int: 1

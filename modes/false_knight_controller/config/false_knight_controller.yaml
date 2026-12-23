@@ -21,6 +21,9 @@ variable_player:
     false_knight_completed:
       int: 1
       action: set
+    geo:
+      int: 200
+      action: add
     #add. add the code here for enabeling vengfull spirit
 
 sound_player:

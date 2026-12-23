@@ -43,6 +43,9 @@ variable_player:
     mode_active:
       int: 0
       action: set
+    geo:
+      int: 30
+      action: add
   
 
 event_player:

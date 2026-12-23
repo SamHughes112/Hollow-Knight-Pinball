@@ -1,0 +1,12 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_geo_controller
+  stop_events: stop_mode_geo_controller
+  priority: 115
+
+slide_player:
+  player_geo:
+    base:
+      action: update
+#add. add this to the actual base slide somewhere where it dosn't block stuff

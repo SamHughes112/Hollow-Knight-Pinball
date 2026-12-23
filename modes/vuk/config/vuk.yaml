@@ -12,6 +12,9 @@ shots:
 variable_player:
   vuk_hit:
     score: 5000
+    geo:
+      int: 10
+      action: add
   mode_vuk_started:
     vuk_active:
       int: 1

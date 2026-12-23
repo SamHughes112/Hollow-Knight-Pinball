@@ -12,6 +12,9 @@ shots:
 variable_player:
   lane_to_pop_hit:
     score: 5000
+    geo:
+      int: 10
+      action: add
   mode_lane_to_pop_started:
     lane_to_pop_active:
       int: 1

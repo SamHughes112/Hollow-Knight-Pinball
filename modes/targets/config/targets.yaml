@@ -29,6 +29,9 @@ shot_groups:
 variable_player:
   targets_hit:
     score: 2500
+    geo:
+      int: 6
+      action: add
   mode_targets_started:
     targets_active:
       int: 1

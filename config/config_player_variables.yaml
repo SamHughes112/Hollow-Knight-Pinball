@@ -44,6 +44,8 @@ player_vars:
     initial_value: 9
   number_of_modes_completed:
     initial_value: 0
+  geo:
+    initial_value: 0
 
 #False Knight
   false_knight_health:
