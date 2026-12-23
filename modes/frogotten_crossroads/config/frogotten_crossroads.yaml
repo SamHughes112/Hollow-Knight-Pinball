@@ -20,11 +20,18 @@ sound_player:
     crossroads:
       bus: music
       loops: -1
+  mode_forgotten_crossroads_will_stop:
+    crossroads:
+      action: stop
 
 variable_player:
   mode_frogotten_crossroads_started:
     frogotten_crossroads_active:
       int: 1
+      action: set
+  mode_frogotten_crossroads_will_stop:
+    frogotten_crossroads_active:
+      int: 0
       action: set
 
 event_player:

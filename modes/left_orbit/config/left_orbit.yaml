@@ -16,3 +16,7 @@ variable_player:
     left_orbit_active:
       int: 1
       action: set
+  mode_left_orbit_will_stop:
+    left_orbit_active:
+      int: 0
+      action: set

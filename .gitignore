@@ -5,6 +5,7 @@
 
 #Prevent songs/sound effects from being put into the repository for future reference
 /sounds/
+/addons/godot_super-wakatime
 
 
 .VSCodeCounter/

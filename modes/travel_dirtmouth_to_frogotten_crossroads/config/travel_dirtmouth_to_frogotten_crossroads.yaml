@@ -36,6 +36,13 @@ variable_player:
     travel_shots_remaining_travel_dirtmouth_to_frogotten_crossroads: 
       int: 3 - current_player.travel_progress
       action: set
+  mode_travel_dirtmouth_to_frogotten_crossroads_will_stop:
+    travel_progress:
+      int: 0
+      action: set
+    mode_active:
+      int: 0
+      action: set
   
 
 event_player:

@@ -26,3 +26,7 @@ variable_player:
     slingshots_active:
       int: 1
       action: set
+  mode_slingshots_will_stop:
+    slingshots_active:
+      int: 0
+      action: set
