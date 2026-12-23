@@ -1,22 +1,23 @@
-[gd_scene load_steps=18 format=3 uid="uid://bwyhdl2i4vyep"]
+[gd_scene load_steps=19 format=3 uid="uid://bwyhdl2i4vyep"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_b71wd"]
 [ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="2_mixwp"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="3_myvl5"]
-[ext_resource type="Texture2D" uid="uid://dwrptuvntsxh5" path="res://godot_assets/mask_and_vessel_assets/empty_mask.png" id="4_6vrr4"]
+[ext_resource type="Texture2D" uid="uid://dwrptuvntsxh5" path="res://godot_assets/base_mode_assets/empty_mask.png" id="4_6vrr4"]
 [ext_resource type="Script" uid="uid://g50gvmnepohu" path="res://addons/mpf-gmc/classes/mpf_conditional.gd" id="4_myvl5"]
-[ext_resource type="Texture2D" uid="uid://grluojgvkbrl" path="res://godot_assets/mask_and_vessel_assets/full_mask.png" id="6_smx5b"]
-[ext_resource type="Texture2D" uid="uid://dgx87ekvk0gof" path="res://godot_assets/mask_and_vessel_assets/empty_small_vessel.png" id="7_735fb"]
-[ext_resource type="Texture2D" uid="uid://btkygagup7piu" path="res://godot_assets/mask_and_vessel_assets/1_soul_vesssel.png" id="8_hp336"]
-[ext_resource type="Texture2D" uid="uid://gkhitps8nsed" path="res://godot_assets/mask_and_vessel_assets/2_soul_vessel.png" id="9_ftlc5"]
-[ext_resource type="Texture2D" uid="uid://p5ajp7cuisnp" path="res://godot_assets/mask_and_vessel_assets/3_soul_vessel.png" id="10_nef13"]
-[ext_resource type="Texture2D" uid="uid://cgqmyusm7hr0u" path="res://godot_assets/mask_and_vessel_assets/4_soul_vessel.png" id="11_spjel"]
-[ext_resource type="Texture2D" uid="uid://c2s8wu5acup4x" path="res://godot_assets/mask_and_vessel_assets/5_soul_vessel.png" id="12_fw7mc"]
-[ext_resource type="Texture2D" uid="uid://c51a1hsqoefj5" path="res://godot_assets/mask_and_vessel_assets/6_soul_vessel.png" id="13_avh2n"]
-[ext_resource type="Texture2D" uid="uid://cyrjttydbykmh" path="res://godot_assets/mask_and_vessel_assets/7_soul_vessel.png" id="14_ukjfp"]
-[ext_resource type="Texture2D" uid="uid://xytjg8ys5lve" path="res://godot_assets/mask_and_vessel_assets/8_soul_vessel.png" id="15_r1rew"]
-[ext_resource type="Texture2D" uid="uid://2vbyhps6i4i" path="res://godot_assets/mask_and_vessel_assets/9_soul_main_vessel.png" id="16_2y4wy"]
-[ext_resource type="Texture2D" uid="uid://cm6572b00b1r3" path="res://godot_assets/mask_and_vessel_assets/mini_vessel_full.png" id="17_hp336"]
+[ext_resource type="Texture2D" uid="uid://grluojgvkbrl" path="res://godot_assets/base_mode_assets/full_mask.png" id="6_smx5b"]
+[ext_resource type="Texture2D" uid="uid://dgx87ekvk0gof" path="res://godot_assets/base_mode_assets/empty_small_vessel.png" id="7_735fb"]
+[ext_resource type="Texture2D" uid="uid://btkygagup7piu" path="res://godot_assets/base_mode_assets/1_soul_vesssel.png" id="8_hp336"]
+[ext_resource type="Texture2D" uid="uid://gkhitps8nsed" path="res://godot_assets/base_mode_assets/2_soul_vessel.png" id="9_ftlc5"]
+[ext_resource type="Texture2D" uid="uid://p5ajp7cuisnp" path="res://godot_assets/base_mode_assets/3_soul_vessel.png" id="10_nef13"]
+[ext_resource type="Texture2D" uid="uid://cgqmyusm7hr0u" path="res://godot_assets/base_mode_assets/4_soul_vessel.png" id="11_spjel"]
+[ext_resource type="Texture2D" uid="uid://c2s8wu5acup4x" path="res://godot_assets/base_mode_assets/5_soul_vessel.png" id="12_fw7mc"]
+[ext_resource type="Texture2D" uid="uid://c51a1hsqoefj5" path="res://godot_assets/base_mode_assets/6_soul_vessel.png" id="13_avh2n"]
+[ext_resource type="Texture2D" uid="uid://cyrjttydbykmh" path="res://godot_assets/base_mode_assets/7_soul_vessel.png" id="14_ukjfp"]
+[ext_resource type="Texture2D" uid="uid://xytjg8ys5lve" path="res://godot_assets/base_mode_assets/8_soul_vessel.png" id="15_r1rew"]
+[ext_resource type="Texture2D" uid="uid://2vbyhps6i4i" path="res://godot_assets/base_mode_assets/9_soul_main_vessel.png" id="16_2y4wy"]
+[ext_resource type="Texture2D" uid="uid://cm6572b00b1r3" path="res://godot_assets/base_mode_assets/mini_vessel_full.png" id="17_hp336"]
+[ext_resource type="Texture2D" uid="uid://c2hobv82nwtxo" path="res://godot_assets/base_mode_assets/Geo.png" id="18_ftlc5"]
 
 [node name="base" type="Control"]
 z_index = 1
@@ -168,10 +169,10 @@ anchor_left = 1.0
 anchor_top = 1.0
 anchor_right = 1.0
 anchor_bottom = 1.0
-offset_left = 412.0
-offset_top = -60.0
-offset_right = 614.0
-offset_bottom = 36.0
+offset_left = 404.0
+offset_top = -63.0
+offset_right = 606.0
+offset_bottom = 33.0
 grow_horizontal = 0
 grow_vertical = 0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
@@ -809,3 +810,32 @@ z_index = 2
 position = Vector2(23, 121)
 scale = Vector2(0.071897574, 0.07189758)
 texture = ExtResource("17_hp336")
+
+[node name="geo_display" type="Label" parent="."]
+z_index = 2
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 472.0
+offset_top = 149.0
+offset_right = 573.0
+offset_bottom = -777.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 1
+theme_override_fonts/font = ExtResource("2_mixwp")
+theme_override_font_sizes/font_size = 72
+text = "123"
+vertical_alignment = 1
+script = ExtResource("3_myvl5")
+variable_name = "geo"
+comma_separate = true
+min_digits = 1
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="geo_icon" type="Sprite2D" parent="."]
+position = Vector2(413, 195.99994)
+scale = Vector2(1.6935484, 1.6935484)
+texture = ExtResource("18_ftlc5")

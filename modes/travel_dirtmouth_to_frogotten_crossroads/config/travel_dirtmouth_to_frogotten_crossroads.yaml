@@ -44,7 +44,7 @@ variable_player:
       int: 0
       action: set
     geo:
-      int: 30
+      int: 50
       action: add
   
 

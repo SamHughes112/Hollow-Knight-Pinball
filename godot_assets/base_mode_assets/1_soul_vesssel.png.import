@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://gkhitps8nsed"
-path="res://.godot/imported/2_soul_vessel.png-5c15299a1b117c86a2217a0a321fca12.ctex"
+uid="uid://btkygagup7piu"
+path="res://.godot/imported/1_soul_vesssel.png-db6971a924a57379ce6c9abd01388976.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_assets/mask_and_vessel_assets/2_soul_vessel.png"
-dest_files=["res://.godot/imported/2_soul_vessel.png-5c15299a1b117c86a2217a0a321fca12.ctex"]
+source_file="res://godot_assets/base_mode_assets/1_soul_vesssel.png"
+dest_files=["res://.godot/imported/1_soul_vesssel.png-db6971a924a57379ce6c9abd01388976.ctex"]
 
 [params]
 

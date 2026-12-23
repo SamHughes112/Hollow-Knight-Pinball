@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cm6572b00b1r3"
-path="res://.godot/imported/mini_vessel_full.png-196e65849859b1a4cbd82a0dd919a6ae.ctex"
+path="res://.godot/imported/mini_vessel_full.png-816f51440b63f39234efe00520ae8cd2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_assets/mask_and_vessel_assets/mini_vessel_full.png"
-dest_files=["res://.godot/imported/mini_vessel_full.png-196e65849859b1a4cbd82a0dd919a6ae.ctex"]
+source_file="res://godot_assets/base_mode_assets/mini_vessel_full.png"
+dest_files=["res://.godot/imported/mini_vessel_full.png-816f51440b63f39234efe00520ae8cd2.ctex"]
 
 [params]
 

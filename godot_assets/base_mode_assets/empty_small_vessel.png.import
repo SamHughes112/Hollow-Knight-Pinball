@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bdokp67kaoxa5"
-path="res://.godot/imported/Geo - HUD_coin_v020004.png-ac1bcfc48571a3dc0fd4e9d3d2c4c69f.ctex"
+uid="uid://dgx87ekvk0gof"
+path="res://.godot/imported/empty_small_vessel.png-cc8cd5e742badc283a46058111f0f2ef.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_assets/upgrade icons and unlock screens/Geo - HUD_coin_v020004.png"
-dest_files=["res://.godot/imported/Geo - HUD_coin_v020004.png-ac1bcfc48571a3dc0fd4e9d3d2c4c69f.ctex"]
+source_file="res://godot_assets/base_mode_assets/empty_small_vessel.png"
+dest_files=["res://.godot/imported/empty_small_vessel.png-cc8cd5e742badc283a46058111f0f2ef.ctex"]
 
 [params]
 
