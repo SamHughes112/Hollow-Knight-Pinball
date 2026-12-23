@@ -59,3 +59,9 @@ variable_player:
       int: 1
       action: add
     score: 10000*current_player.number_of_modes_completed
+
+#add. potentially move but couldn't because the effect gets cut off when he dies
+sound_player:
+  mode_false_knight_controller_stopped:
+    false_knight_death:
+      bus: effects

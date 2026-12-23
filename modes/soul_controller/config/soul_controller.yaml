@@ -10,7 +10,7 @@ variable_player:
     soul{current_player.soul < current_player.max_soul}:
       int: 1
       action: add
-  atempt_heal{current_player.soul >= 3 and current_player.masks < current_player.max_masks}:
+  complete_heal:
     score: 5000
     masks:
       int: 1
@@ -19,10 +19,19 @@ variable_player:
       int: -3
       action: add 
 
+event_player:
+  atempt_heal{current_player.soul >= 3 and current_player.masks < current_player.max_masks}:
+   - complete_heal
+
 slide_player:
   player_soul:
     base:
       action: update
+
+sound_player:
+  complete_heal:
+    heal_success:
+      bus: effects
 
 #add. ways to expend the soul in here
 #add. add spells somewhere so that they can be accsess from everywhere maybe a lock with mode_activated like just make it a plunge ball into plau
