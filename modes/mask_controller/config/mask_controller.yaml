@@ -9,6 +9,9 @@ mode:
 event_player:
   player_masks{current_player.masks <= 0}:
     - stop_mode_false_knight_controller
+    - stop_mode_false_knight_stun
+    - stop_mode_false_knight_attack
+    - stop_mode_gruz_mother
 
 slide_player:
   player_masks:

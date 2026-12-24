@@ -17,6 +17,9 @@ shot_groups:
   gruz_mother_damage: 
     shots: gruz_mother_left_orbit, gruz_mother_right_orbit, gruz_mother_lane_to_pop
 
+slide_player:
+  mode_gruz_mother_started: gruz_mother
+
 variable_player:
   mode_gruz_mother_started:
     mode_active:
@@ -42,13 +45,12 @@ variable_player:
     gruz_mother_health:
       int: -1
       action: add
-    soul:
-      int: 1
-      action: add
 
 event_player:
   gruz_mother_damage_hit{current_player.gruz_mother_health <= 0}:
     - stop_mode_gruz_mother
     - mode_completed
+  gruz_mother_damage_hit:
+    - gain_soul
 
-#add. mode select slideshow both mpf and gmc, a slide to display, sound effects, health dealing damage and dodging, music
+#add. a slide to display, sound effects, health dealing damage and dodging, music

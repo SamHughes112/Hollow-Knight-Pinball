@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://f6ndvdjlnbf6"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_hna8a"]
+[ext_resource type="Texture2D" uid="uid://b864f2sw3y3jw" path="res://godot_assets/Gruz Mother/gruz_mother_background.JPG" id="2_roa6v"]
+
+[node name="gruz_mother" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_hna8a")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="gruz_mother_background" type="Sprite2D" parent="."]
+position = Vector2(850, 406)
+scale = Vector2(1.9277775, 1.9277778)
+texture = ExtResource("2_roa6v")
