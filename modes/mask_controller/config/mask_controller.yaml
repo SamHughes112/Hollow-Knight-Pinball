@@ -24,13 +24,20 @@ sound_player:
       bus: effects
 
 variable_player:
+#I don't know why this is doubled up however I am worried removing one will break it
   player_masks{current_player.masks <= 0 and current_player.mode_active == 0}:
     masks:
-      int: 1
+      int: 5
+      action: set
+    geo:
+      int: 0
       action: set
   player_mode_active{current_player.masks <= 0 and current_player.mode_active == 0}:
     masks:
-      int: 1
+      int: 5
+      action: set
+    geo:
+      int: 0
       action: set
   deal_damage_to_player:
     masks:
