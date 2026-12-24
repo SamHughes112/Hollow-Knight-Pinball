@@ -55,6 +55,15 @@ event_player:
   timer_gruz_mother_attack_timer_complete:
     - deal_damage_to_player
 
+sound_player:
+  mode_gruz_mother_started:
+    decisive_battle:
+      bus: music
+      loops: -1
+  mode_gruz_mother_will_stop:
+    decisive_battle:
+      action: stop
+
 timers:
   gruz_mother_attack_timer:
     end_value: 1
@@ -70,4 +79,4 @@ timers:
       - event: ramp_hit
         action: restart
 
-#add. a slide to display, sound effects, health dealing damage and dodging, music
+#add. sound effects, music

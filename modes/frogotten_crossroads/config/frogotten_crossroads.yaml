@@ -16,7 +16,12 @@ sound_player:
     crossroads:
       bus: music
       loops: -1
+  #add one of these for all modes
   mode_false_knight_controller_stopped:
+    crossroads:
+      bus: music
+      loops: -1
+  mode_gruz_mother_stopped:
     crossroads:
       bus: music
       loops: -1
