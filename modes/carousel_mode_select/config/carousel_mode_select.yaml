@@ -10,6 +10,7 @@ mode:
 mode_settings:
   selectable_items:
     - false_knight_controller{current_player.frogotten_crossroads_active == 1 and current_player.false_knight_completed == 0}
+    - gruz_mother{current_player.frogotten_crossroads_active == 1 and current_player.gruz_mother_completed == 0}
     - travel_dirtmouth_to_frogotten_crossroads{current_player.dirtmouth_active == 1 or current_player.frogotten_crossroads_active == 1}
     - leave
   select_item_events: flipper_cancel
@@ -27,6 +28,9 @@ event_player:
     - stop_mode_carousel_mode_select
   carousel_item_selected{item == 'false_knight_controller'}: 
     - start_mode_false_knight_controller
+    - stop_mode_carousel_mode_select
+  carousel_item_selected{item == 'gruz_mother'}:
+    - start_mode_gruzz_mother
     - stop_mode_carousel_mode_select
   carousel_item_selected{item == 'leave'}: 
     - stop_mode_carousel_mode_select

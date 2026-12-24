@@ -35,6 +35,7 @@ event_player:
     - stop_mode_false_knight_stun
     - stop_mode_frogotten_crossroads
     - stop_mode_geo_controller
+    - stop_mode_gruz_mother
     - stop_mode_lane_to_pop
     - stop_mode_lanes
     - stop_mode_left_orbit

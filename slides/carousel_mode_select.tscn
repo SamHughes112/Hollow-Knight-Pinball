@@ -1,4 +1,4 @@
-[gd_scene load_steps=7 format=3 uid="uid://mkl75c2yicip"]
+[gd_scene load_steps=8 format=3 uid="uid://mkl75c2yicip"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_osw5t"]
 [ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="2_ijjx3"]
@@ -6,6 +6,7 @@
 [ext_resource type="Script" uid="uid://dpe3dq8axt3g7" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="4_vasbt"]
 [ext_resource type="Texture2D" uid="uid://dbqtslumw7sge" path="res://godot_assets/carousel selection/dirtmouth_and_frogotten_crossroads.png" id="5_rri61"]
 [ext_resource type="Texture2D" uid="uid://damxwo1764vh5" path="res://godot_assets/carousel selection/False_Knight_Sprite.png" id="6_p3xnr"]
+[ext_resource type="Texture2D" uid="uid://105qmskl7m5a" path="res://godot_assets/carousel selection/Gruz_Mother_Sprite.png" id="7_ijjx3"]
 
 [node name="carousel_mode_select" type="Control"]
 z_index = 5
@@ -81,7 +82,7 @@ theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/font = ExtResource("2_ijjx3")
 theme_override_font_sizes/font_size = 70
-text = "Fight the False Knight"
+text = "False Knight"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
@@ -90,6 +91,28 @@ autowrap_mode = 2
 position = Vector2(1219, 650.99994)
 scale = Vector2(1.8322753, 1.8322753)
 texture = ExtResource("6_p3xnr")
+
+[node name="gruz_mother" type="Node2D" parent="carousel_mode_select"]
+z_index = 5
+
+[node name="gruz_mother_text" type="Label" parent="carousel_mode_select/gruz_mother"]
+offset_left = 659.0
+offset_top = 19.0
+offset_right = 1907.0
+offset_bottom = 224.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_ijjx3")
+theme_override_font_sizes/font_size = 70
+text = "Gruz Mother"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+
+[node name="Gruz_Mother_Sprite" type="Sprite2D" parent="carousel_mode_select/gruz_mother"]
+position = Vector2(1280, 558)
+scale = Vector2(2.5902271, 2.5902271)
+texture = ExtResource("7_ijjx3")
 
 [node name="leave" type="Node2D" parent="carousel_mode_select"]
 z_index = 5

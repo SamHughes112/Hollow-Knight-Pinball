@@ -18,13 +18,13 @@ variable_player:
     mode_active:
       int: 0
       action: set
+  mode_false_knight_controller_will_stop{current_player.false_knight_health <= 0}:
     false_knight_completed:
       int: 1
       action: set
     geo:
       int: 200
       action: add
-    #add. add the code here for enabeling vengfull spirit
 
 sound_player:
   mode_false_knight_controller_started:

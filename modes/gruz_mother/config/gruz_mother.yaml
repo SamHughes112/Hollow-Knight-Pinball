@@ -1,0 +1,42 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_gruz_mother
+  stop_events: stop_mode_gruz_mother
+  priority: 300
+
+variable_player:
+  mode_gruz_mother_started:
+    mode_active:
+      int: 1
+      action: set
+    gruz_mother_health:
+      int: 5
+      action: set
+    score: 15000
+  mode_gruz_mother_will_end:
+    mode_active:
+      int: 0
+      action: set
+  mode_gruz_mother_will_end{current_player.gruz_mother_health <= 0}:
+    gruz_mother_completed:
+      int: 1
+      action: set
+    geo: 
+      int: 100
+      action: add
+  left_orbit_hit, right_orbit_hit, lane_to_pop_hit:
+    score: 40000
+    gruz_mother_health:
+      int: -1
+      action: add
+    soul:
+      int: 1
+      action: add
+
+event_player:
+  left_orbit_hit, right_orbit_hit, lane_to_pop_hit{current_player.gruz_mother_health <= 0}:
+    - stop_mode_gruz_mother
+    - mode_completed
+
+#add. mode select slideshow both mpf and gmc, a slide to display, sound effects, health dealing damage and dodging, music

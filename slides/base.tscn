@@ -836,6 +836,7 @@ min_digits = 1
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
 
 [node name="geo_icon" type="Sprite2D" parent="."]
+z_index = 2
 position = Vector2(413, 195.99994)
 scale = Vector2(1.6935484, 1.6935484)
 texture = ExtResource("18_ftlc5")
