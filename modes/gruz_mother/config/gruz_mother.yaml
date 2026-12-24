@@ -5,6 +5,18 @@ mode:
   stop_events: stop_mode_gruz_mother
   priority: 300
 
+shots:
+  gruz_mother_left_orbit:
+    switch: s_left_orbit
+  gruz_mother_right_orbit:
+    switch: s_right_orbit
+  gruz_mother_lane_to_pop:
+    switch: s_lane_to_pop
+
+shot_groups:
+  gruz_mother_damage: 
+    shots: gruz_mother_left_orbit, gruz_mother_right_orbit, gruz_mother_lane_to_pop
+
 variable_player:
   mode_gruz_mother_started:
     mode_active:
@@ -25,7 +37,7 @@ variable_player:
     geo: 
       int: 100
       action: add
-  left_orbit_hit, right_orbit_hit, lane_to_pop_hit:
+  gruz_mother_damage_hit:
     score: 40000
     gruz_mother_health:
       int: -1
@@ -35,7 +47,7 @@ variable_player:
       action: add
 
 event_player:
-  left_orbit_hit, right_orbit_hit, lane_to_pop_hit{current_player.gruz_mother_health <= 0}:
+  gruz_mother_damage_hit{current_player.gruz_mother_health <= 0}:
     - stop_mode_gruz_mother
     - mode_completed
 

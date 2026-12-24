@@ -30,7 +30,7 @@ event_player:
     - start_mode_false_knight_controller
     - stop_mode_carousel_mode_select
   carousel_item_selected{item == 'gruz_mother'}:
-    - start_mode_gruzz_mother
+    - start_mode_gruz_mother
     - stop_mode_carousel_mode_select
   carousel_item_selected{item == 'leave'}: 
     - stop_mode_carousel_mode_select
