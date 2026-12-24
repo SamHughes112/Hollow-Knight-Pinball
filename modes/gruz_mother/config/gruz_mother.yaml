@@ -52,5 +52,22 @@ event_player:
     - mode_completed
   gruz_mother_damage_hit:
     - gain_soul
+  timer_gruz_mother_attack_timer_complete:
+    - deal_damage_to_player
+
+timers:
+  gruz_mother_attack_timer:
+    end_value: 1
+    tick_interval: 15s
+    start_running: true
+    restart_on_complete: true
+    control_events:
+      - event: flipper_cradle
+        action: stop
+      - event: flipper_cradle_release
+        action: start
+      #this is dodge code
+      - event: ramp_hit
+        action: restart
 
 #add. a slide to display, sound effects, health dealing damage and dodging, music
