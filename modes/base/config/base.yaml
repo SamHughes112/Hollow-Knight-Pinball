@@ -68,3 +68,6 @@ sound_player:
   mode_false_knight_controller_stopped:
     false_knight_death:
       bus: effects
+  mode_gruz_mother_stopped:
+    generic_death:
+      bus: effects

@@ -63,6 +63,9 @@ sound_player:
   mode_gruz_mother_will_stop:
     decisive_battle:
       action: stop
+  gruz_mother_damage_hit:
+    generic_damage:
+      bus: effects
 
 timers:
   gruz_mother_attack_timer:
@@ -78,5 +81,3 @@ timers:
       #this is dodge code
       - event: ramp_hit
         action: restart
-
-#add. sound effects, music
