@@ -26,11 +26,11 @@ variable_player:
       int: 5
       action: set
     score: 15000
-  mode_gruz_mother_will_end:
+  mode_gruz_mother_will_stop:
     mode_active:
       int: 0
       action: set
-  mode_gruz_mother_will_end{current_player.gruz_mother_health <= 0}:
+  mode_gruz_mother_will_stop{current_player.gruz_mother_health <= 0}:
     gruz_mother_completed:
       int: 1
       action: set
