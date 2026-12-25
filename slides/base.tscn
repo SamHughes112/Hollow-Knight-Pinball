@@ -6,17 +6,17 @@
 [ext_resource type="Texture2D" uid="uid://dwrptuvntsxh5" path="res://godot_assets/base_mode_assets/empty_mask.png" id="4_6vrr4"]
 [ext_resource type="Script" uid="uid://g50gvmnepohu" path="res://addons/mpf-gmc/classes/mpf_conditional.gd" id="4_myvl5"]
 [ext_resource type="Texture2D" uid="uid://grluojgvkbrl" path="res://godot_assets/base_mode_assets/full_mask.png" id="6_smx5b"]
-[ext_resource type="Texture2D" uid="uid://dgx87ekvk0gof" path="res://godot_assets/base_mode_assets/empty_small_vessel.png" id="7_735fb"]
-[ext_resource type="Texture2D" uid="uid://btkygagup7piu" path="res://godot_assets/base_mode_assets/1_soul_vesssel.png" id="8_hp336"]
-[ext_resource type="Texture2D" uid="uid://gkhitps8nsed" path="res://godot_assets/base_mode_assets/2_soul_vessel.png" id="9_ftlc5"]
-[ext_resource type="Texture2D" uid="uid://p5ajp7cuisnp" path="res://godot_assets/base_mode_assets/3_soul_vessel.png" id="10_nef13"]
-[ext_resource type="Texture2D" uid="uid://cgqmyusm7hr0u" path="res://godot_assets/base_mode_assets/4_soul_vessel.png" id="11_spjel"]
-[ext_resource type="Texture2D" uid="uid://c2s8wu5acup4x" path="res://godot_assets/base_mode_assets/5_soul_vessel.png" id="12_fw7mc"]
-[ext_resource type="Texture2D" uid="uid://c51a1hsqoefj5" path="res://godot_assets/base_mode_assets/6_soul_vessel.png" id="13_avh2n"]
-[ext_resource type="Texture2D" uid="uid://cyrjttydbykmh" path="res://godot_assets/base_mode_assets/7_soul_vessel.png" id="14_ukjfp"]
-[ext_resource type="Texture2D" uid="uid://xytjg8ys5lve" path="res://godot_assets/base_mode_assets/8_soul_vessel.png" id="15_r1rew"]
-[ext_resource type="Texture2D" uid="uid://2vbyhps6i4i" path="res://godot_assets/base_mode_assets/9_soul_main_vessel.png" id="16_2y4wy"]
-[ext_resource type="Texture2D" uid="uid://cm6572b00b1r3" path="res://godot_assets/base_mode_assets/mini_vessel_full.png" id="17_hp336"]
+[ext_resource type="Texture2D" uid="uid://c5sqts33cauhf" path="res://godot_assets/base_mode_assets/soul_0.png" id="7_hp336"]
+[ext_resource type="Texture2D" uid="uid://gb8ehwv8wavh" path="res://godot_assets/base_mode_assets/soul_1.png" id="8_ftlc5"]
+[ext_resource type="Texture2D" uid="uid://c85uo683aonoq" path="res://godot_assets/base_mode_assets/soul_2.png" id="9_nef13"]
+[ext_resource type="Texture2D" uid="uid://daqes81lecw5w" path="res://godot_assets/base_mode_assets/soul_3.png" id="10_spjel"]
+[ext_resource type="Texture2D" uid="uid://8k3gjelsbpa7" path="res://godot_assets/base_mode_assets/soul_4.png" id="11_fw7mc"]
+[ext_resource type="Texture2D" uid="uid://ek1nipv4ewyk" path="res://godot_assets/base_mode_assets/soul_5.png" id="12_avh2n"]
+[ext_resource type="Texture2D" uid="uid://gewjosdnf64x" path="res://godot_assets/base_mode_assets/soul_6.png" id="13_ukjfp"]
+[ext_resource type="Texture2D" uid="uid://bsh5adhra6snt" path="res://godot_assets/base_mode_assets/soul_7.png" id="14_r1rew"]
+[ext_resource type="Texture2D" uid="uid://bvv313e32q2bv" path="res://godot_assets/base_mode_assets/soul_9.png" id="15_2y4wy"]
+[ext_resource type="Texture2D" uid="uid://7jyx7quhtk08" path="res://godot_assets/base_mode_assets/mini_soul_2.png" id="16_ftlc5"]
+[ext_resource type="Texture2D" uid="uid://bsutj17m3ass4" path="res://godot_assets/base_mode_assets/mini_soul_3.png" id="17_nef13"]
 [ext_resource type="Texture2D" uid="uid://c2hobv82nwtxo" path="res://godot_assets/base_mode_assets/Geo.png" id="18_ftlc5"]
 
 [node name="base" type="Control"]
@@ -426,9 +426,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul0" type="Sprite2D" parent="Soul0"]
 z_index = 2
-position = Vector2(201.00002, 158)
-scale = Vector2(2.1139455, 2.1139455)
-texture = ExtResource("7_735fb")
+position = Vector2(193, 154.00002)
+scale = Vector2(3.2261906, 3.2261906)
+texture = ExtResource("7_hp336")
 
 [node name="Soul1" type="Control" parent="."]
 z_index = 2
@@ -444,9 +444,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul1" type="Sprite2D" parent="Soul1"]
 z_index = 2
-position = Vector2(193.40005, 154.17987)
-scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("8_hp336")
+position = Vector2(196, 159.9307)
+scale = Vector2(3.1287131, 3.1287134)
+texture = ExtResource("8_ftlc5")
 
 [node name="Soul2" type="Control" parent="."]
 z_index = 2
@@ -462,9 +462,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul2" type="Sprite2D" parent="Soul2"]
 z_index = 2
-position = Vector2(193.40005, 154.17987)
-scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("9_ftlc5")
+position = Vector2(195.99998, 155)
+scale = Vector2(3.1253388, 3.1253388)
+texture = ExtResource("9_nef13")
 
 [node name="Soul3" type="Control" parent="."]
 z_index = 2
@@ -480,9 +480,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul3" type="Sprite2D" parent="Soul3"]
 z_index = 2
-position = Vector2(193.40005, 154.17987)
-scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("10_nef13")
+position = Vector2(200, 155)
+scale = Vector2(3.0720336, 3.072034)
+texture = ExtResource("10_spjel")
 
 [node name="Soul4" type="Control" parent="."]
 z_index = 2
@@ -498,9 +498,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul4" type="Sprite2D" parent="Soul4"]
 z_index = 2
-position = Vector2(192, 153)
-scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("11_spjel")
+position = Vector2(211.80246, 147.49998)
+scale = Vector2(3.0403223, 3.040322)
+texture = ExtResource("11_fw7mc")
 
 [node name="Soul5" type="Control" parent="."]
 z_index = 2
@@ -516,9 +516,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul5" type="Sprite2D" parent="Soul5"]
 z_index = 2
-position = Vector2(192, 153)
-scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("12_fw7mc")
+position = Vector2(204, 157)
+scale = Vector2(3.0944445, 3.0944445)
+texture = ExtResource("12_avh2n")
 
 [node name="Soul6" type="Control" parent="."]
 z_index = 2
@@ -534,9 +534,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul6" type="Sprite2D" parent="Soul6"]
 z_index = 2
-position = Vector2(191, 154)
-scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("13_avh2n")
+position = Vector2(195, 154)
+scale = Vector2(2.9996893, 3.0143678)
+texture = ExtResource("13_ukjfp")
 
 [node name="Soul7" type="Control" parent="."]
 z_index = 2
@@ -552,9 +552,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul7" type="Sprite2D" parent="Soul7"]
 z_index = 2
-position = Vector2(190, 155)
-scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("14_ukjfp")
+position = Vector2(195, 156)
+scale = Vector2(3.199429, 3.199429)
+texture = ExtResource("14_r1rew")
 
 [node name="Soul8" type="Control" parent="."]
 z_index = 2
@@ -572,7 +572,6 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 z_index = 2
 position = Vector2(200, 155)
 scale = Vector2(1.3618197, 1.3618197)
-texture = ExtResource("15_r1rew")
 
 [node name="Soul9" type="Control" parent="."]
 z_index = 2
@@ -589,9 +588,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul9" type="Sprite2D" parent="Soul9"]
 z_index = 2
-position = Vector2(195.00002, 149.00002)
-scale = Vector2(2.1764553, 2.176455)
-texture = ExtResource("16_2y4wy")
+position = Vector2(196.00002, 163.00002)
+scale = Vector2(3.104299, 3.104299)
+texture = ExtResource("15_2y4wy")
 
 [node name="Mini_vessel_1" type="Control" parent="."]
 z_index = 2
@@ -606,9 +605,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Mini_vessel_1" type="Sprite2D" parent="Mini_vessel_1"]
 z_index = 2
-position = Vector2(68, 257)
-scale = Vector2(0.57812726, 0.5781272)
-texture = ExtResource("7_735fb")
+position = Vector2(64, 255)
+scale = Vector2(0.9319208, 0.9319207)
+texture = ExtResource("7_hp336")
 
 [node name="Soul10" type="Control" parent="."]
 z_index = 2
@@ -624,9 +623,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul10" type="Sprite2D" parent="Soul10"]
 z_index = 2
-position = Vector2(48.000004, 262.99997)
-scale = Vector2(0.35599503, 0.35599497)
-texture = ExtResource("10_nef13")
+position = Vector2(47.999996, 262)
+scale = Vector2(0.87368435, 0.8736843)
+texture = ExtResource("10_spjel")
 
 [node name="Soul11" type="Control" parent="."]
 z_index = 2
@@ -642,9 +641,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul11" type="Sprite2D" parent="Soul11"]
 z_index = 2
-position = Vector2(45.000004, 261.99997)
-scale = Vector2(0.35599503, 0.35599497)
-texture = ExtResource("13_avh2n")
+position = Vector2(45.999996, 262)
+scale = Vector2(0.8750001, 0.875)
+texture = ExtResource("16_ftlc5")
 
 [node name="Soul12" type="Control" parent="."]
 z_index = 2
@@ -661,9 +660,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul12" type="Sprite2D" parent="Soul12"]
 z_index = 2
-position = Vector2(46.000004, 261)
-scale = Vector2(0.096041024, 0.09604103)
-texture = ExtResource("17_hp336")
+position = Vector2(48, 266)
+scale = Vector2(0.9027778, 0.90277785)
+texture = ExtResource("17_nef13")
 
 [node name="Mini_vessel_2" type="Control" parent="."]
 z_index = 2
@@ -678,9 +677,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Mini_vessel_2" type="Sprite2D" parent="Mini_vessel_2"]
 z_index = 2
-position = Vector2(43, 184)
-scale = Vector2(0.4387234, 0.43872333)
-texture = ExtResource("7_735fb")
+position = Vector2(39.999996, 182)
+scale = Vector2(0.7346808, 0.7346806)
+texture = ExtResource("7_hp336")
 
 [node name="Soul13" type="Control" parent="."]
 z_index = 2
@@ -696,9 +695,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul13" type="Sprite2D" parent="Soul13"]
 z_index = 2
-position = Vector2(24.422323, 189.50557)
-scale = Vector2(0.27222207, 0.27222204)
-texture = ExtResource("10_nef13")
+position = Vector2(23.999998, 189.00002)
+scale = Vector2(0.69473696, 0.69473684)
+texture = ExtResource("10_spjel")
 
 [node name="Soul14" type="Control" parent="."]
 z_index = 2
@@ -714,9 +713,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul14" type="Sprite2D" parent="Soul14"]
 z_index = 2
-position = Vector2(21.389534, 187.1582)
-scale = Vector2(0.27912134, 0.27912128)
-texture = ExtResource("13_avh2n")
+position = Vector2(21.999998, 188.00002)
+scale = Vector2(0.69021773, 0.6902176)
+texture = ExtResource("16_ftlc5")
 
 [node name="Soul15" type="Control" parent="."]
 z_index = 2
@@ -733,9 +732,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul15" type="Sprite2D" parent="Soul15"]
 z_index = 2
-position = Vector2(21.697197, 185.95271)
-scale = Vector2(0.07900642, 0.079006426)
-texture = ExtResource("17_hp336")
+position = Vector2(23.125002, 190.86342)
+scale = Vector2(0.70138884, 0.701389)
+texture = ExtResource("17_nef13")
 
 [node name="Mini_vessel_3" type="Control" parent="."]
 z_index = 2
@@ -752,9 +751,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Mini_vessel_3" type="Sprite2D" parent="Mini_vessel_3"]
 z_index = 2
-position = Vector2(4.9999995, 22)
-scale = Vector2(0.40465784, 0.40465778)
-texture = ExtResource("7_735fb")
+position = Vector2(2.999999, 20)
+scale = Vector2(0.5237575, 0.5237574)
+texture = ExtResource("7_hp336")
 
 [node name="Soul16" type="Control" parent="."]
 z_index = 2
@@ -770,9 +769,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul16" type="Sprite2D" parent="Soul16"]
 z_index = 2
-position = Vector2(23.958649, 124.2528)
-scale = Vector2(0.25492275, 0.25492272)
-texture = ExtResource("10_nef13")
+position = Vector2(25.37894, 123)
+scale = Vector2(0.4842106, 0.48421058)
+texture = ExtResource("10_spjel")
 
 [node name="Soul17" type="Control" parent="."]
 z_index = 2
@@ -788,9 +787,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul17" type="Sprite2D" parent="Soul17"]
 z_index = 2
-position = Vector2(23, 123.00001)
-scale = Vector2(0.25753838, 0.25753832)
-texture = ExtResource("13_avh2n")
+position = Vector2(24, 122)
+scale = Vector2(0.48913053, 0.48913035)
+texture = ExtResource("16_ftlc5")
 
 [node name="Soul18" type="Control" parent="."]
 z_index = 2
@@ -807,9 +806,9 @@ metadata/_custom_type_script = "uid://g50gvmnepohu"
 
 [node name="Soul18" type="Sprite2D" parent="Soul18"]
 z_index = 2
-position = Vector2(23, 121)
-scale = Vector2(0.071897574, 0.07189758)
-texture = ExtResource("17_hp336")
+position = Vector2(25.000002, 123.99999)
+scale = Vector2(0.49537036, 0.49537036)
+texture = ExtResource("17_nef13")
 
 [node name="geo_display" type="Label" parent="."]
 z_index = 2

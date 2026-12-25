@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cm6572b00b1r3"
-path="res://.godot/imported/mini_vessel_full.png-816f51440b63f39234efe00520ae8cd2.ctex"
+uid="uid://7jyx7quhtk08"
+path="res://.godot/imported/mini_soul_2.png-b3842ab8730954f0680081d885f59a45.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://godot_assets/base_mode_assets/mini_vessel_full.png"
-dest_files=["res://.godot/imported/mini_vessel_full.png-816f51440b63f39234efe00520ae8cd2.ctex"]
+source_file="res://godot_assets/base_mode_assets/mini_soul_2.png"
+dest_files=["res://.godot/imported/mini_soul_2.png-b3842ab8730954f0680081d885f59a45.ctex"]
 
 [params]
 
