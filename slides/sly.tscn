@@ -33,6 +33,7 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="geo" type="Sprite2D" parent="."]
+z_index = 5
 position = Vector2(1368.0001, 944)
 scale = Vector2(1.7580645, 1.7580645)
 texture = ExtResource("3_tnyi0")
@@ -48,8 +49,10 @@ script = ExtResource("3_ylaws")
 metadata/_custom_type_script = "uid://dpe3dq8axt3g7"
 
 [node name="mask1" type="Node2D" parent="sly"]
+z_index = 5
 
 [node name="mask" type="Sprite2D" parent="sly/mask1"]
+z_index = 5
 position = Vector2(1292, 392)
 scale = Vector2(2.0025315, 2.0025315)
 texture = ExtResource("5_abovy")
@@ -87,8 +90,10 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="vessel1" type="Node2D" parent="sly"]
+z_index = 5
 
 [node name="vessel" type="Sprite2D" parent="sly/vessel1"]
+z_index = 5
 position = Vector2(1284.0001, 413)
 scale = Vector2(4.500633, 4.500633)
 texture = ExtResource("6_8trh0")
@@ -126,8 +131,10 @@ vertical_alignment = 1
 autowrap_mode = 3
 
 [node name="lumafly_lantern" type="Node2D" parent="sly"]
+z_index = 5
 
 [node name="lantern" type="Sprite2D" parent="sly/lumafly_lantern"]
+z_index = 5
 position = Vector2(1282, 456)
 scale = Vector2(5.160152, 5.160152)
 texture = ExtResource("7_ahoh0")
@@ -168,11 +175,11 @@ autowrap_mode = 3
 z_index = 5
 
 [node name="leave_text" type="Label" parent="sly/leave"]
-visible = false
+z_index = 5
 offset_left = 674.0
-offset_top = 32.0
+offset_top = -42.0
 offset_right = 1922.0
-offset_bottom = 1042.0
+offset_bottom = 968.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 15
 theme_override_fonts/font = ExtResource("2_n2gwm")

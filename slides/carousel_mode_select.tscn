@@ -1,4 +1,4 @@
-[gd_scene load_steps=8 format=3 uid="uid://mkl75c2yicip"]
+[gd_scene load_steps=9 format=3 uid="uid://mkl75c2yicip"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_osw5t"]
 [ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="2_ijjx3"]
@@ -7,6 +7,7 @@
 [ext_resource type="Texture2D" uid="uid://dbqtslumw7sge" path="res://godot_assets/carousel selection/dirtmouth_and_frogotten_crossroads.png" id="5_rri61"]
 [ext_resource type="Texture2D" uid="uid://damxwo1764vh5" path="res://godot_assets/carousel selection/False_Knight_Sprite.png" id="6_p3xnr"]
 [ext_resource type="Texture2D" uid="uid://105qmskl7m5a" path="res://godot_assets/carousel selection/Gruz_Mother_Sprite.png" id="7_ijjx3"]
+[ext_resource type="Texture2D" uid="uid://b85cyck5clkc7" path="res://godot_assets/carousel selection/Sly_Sprite.png" id="7_qj4st"]
 
 [node name="carousel_mode_select" type="Control"]
 z_index = 5
@@ -86,11 +87,35 @@ text = "False Knight"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="FalseKnightSprite" type="Sprite2D" parent="carousel_mode_select/false_knight_controller"]
 position = Vector2(1219, 650.99994)
 scale = Vector2(1.8322753, 1.8322753)
 texture = ExtResource("6_p3xnr")
+
+[node name="sly" type="Node2D" parent="carousel_mode_select"]
+z_index = 5
+
+[node name="sly_text" type="Label" parent="carousel_mode_select/sly"]
+offset_left = 659.0
+offset_top = 192.0
+offset_right = 1907.0
+offset_bottom = 397.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_ijjx3")
+theme_override_font_sizes/font_size = 70
+text = "Sly's Shop"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="SlySprite" type="Sprite2D" parent="carousel_mode_select/sly"]
+position = Vector2(1273, 643)
+scale = Vector2(3.1888642, 3.1888642)
+texture = ExtResource("7_qj4st")
 
 [node name="gruz_mother" type="Node2D" parent="carousel_mode_select"]
 z_index = 5
@@ -130,3 +155,4 @@ text = "Leave Without Selecting a Mode"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+metadata/_edit_use_anchors_ = true

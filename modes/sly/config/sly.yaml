@@ -23,9 +23,12 @@ slide_player:
 
 #add. add geo constraints, and constraints for not already having bought them
 #add. add some sort of can't buy warning
-#add. z index of 5 on the slideshow
+#add. a background
 #add. add it to the mode select slideshow with dirtmoth and gruz mother as reqs
 #add. need a geo display in the shop
+#add. add ways to jump through the game quickly
+#add. scoring for aquiring items be pretty generous
+#add. sound effects for entering leaving and buying items
 event_player:
   carousel_item_selected{item == 'mask1'}: 
     - buy_sly_mask1
