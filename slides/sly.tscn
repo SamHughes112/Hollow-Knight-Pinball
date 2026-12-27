@@ -1,0 +1,184 @@
+[gd_scene load_steps=8 format=3 uid="uid://ch3gk1auqcfgn"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ks4ca"]
+[ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="2_n2gwm"]
+[ext_resource type="Texture2D" uid="uid://c2hobv82nwtxo" path="res://godot_assets/base_mode_assets/Geo.png" id="3_tnyi0"]
+[ext_resource type="Script" uid="uid://dpe3dq8axt3g7" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="3_ylaws"]
+[ext_resource type="Texture2D" uid="uid://grluojgvkbrl" path="res://godot_assets/base_mode_assets/full_mask.png" id="5_abovy"]
+[ext_resource type="Texture2D" uid="uid://dd4bbepkc2tl7" path="res://godot_assets/Upgrades/soul_vessel.png" id="6_8trh0"]
+[ext_resource type="Texture2D" uid="uid://858l6ndg5vw1" path="res://godot_assets/Upgrades/lumafly_lantern.png" id="7_ahoh0"]
+
+[node name="sly" type="Control"]
+z_index = 5
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_ks4ca")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="Explination Text" type="Label" parent="."]
+z_index = 5
+layout_mode = 0
+offset_left = 86.0
+offset_top = 311.0
+offset_right = 573.0
+offset_bottom = 756.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 80
+text = "Press Both Flippers To Buy An Item"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="geo" type="Sprite2D" parent="."]
+position = Vector2(1368.0001, 944)
+scale = Vector2(1.7580645, 1.7580645)
+texture = ExtResource("3_tnyi0")
+
+[node name="sly" type="Control" parent="."]
+z_index = 5
+anchors_preset = 0
+offset_left = -2.0
+offset_top = 85.0
+offset_right = 38.0
+offset_bottom = 125.0
+script = ExtResource("3_ylaws")
+metadata/_custom_type_script = "uid://dpe3dq8axt3g7"
+
+[node name="mask1" type="Node2D" parent="sly"]
+
+[node name="mask" type="Sprite2D" parent="sly/mask1"]
+position = Vector2(1292, 392)
+scale = Vector2(2.0025315, 2.0025315)
+texture = ExtResource("5_abovy")
+
+[node name="price" type="Label" parent="sly/mask1"]
+z_index = 5
+offset_left = 1144.0
+offset_top = 810.0
+offset_right = 1314.0
+offset_bottom = 919.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 80
+text = "600"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="label" type="Label" parent="sly/mask1"]
+z_index = 5
+offset_left = 971.0
+offset_top = -51.0
+offset_right = 1565.0
+offset_bottom = 58.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 80
+text = "Extra Mask"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="vessel1" type="Node2D" parent="sly"]
+
+[node name="vessel" type="Sprite2D" parent="sly/vessel1"]
+position = Vector2(1284.0001, 413)
+scale = Vector2(4.500633, 4.500633)
+texture = ExtResource("6_8trh0")
+
+[node name="price" type="Label" parent="sly/vessel1"]
+z_index = 5
+offset_left = 1102.0
+offset_top = 810.0
+offset_right = 1314.0
+offset_bottom = 919.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 80
+text = "1,650"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="label" type="Label" parent="sly/vessel1"]
+z_index = 5
+offset_left = 971.0
+offset_top = -51.0
+offset_right = 1565.0
+offset_bottom = 58.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 80
+text = "Extra Vessel"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="lumafly_lantern" type="Node2D" parent="sly"]
+
+[node name="lantern" type="Sprite2D" parent="sly/lumafly_lantern"]
+position = Vector2(1282, 456)
+scale = Vector2(5.160152, 5.160152)
+texture = ExtResource("7_ahoh0")
+
+[node name="price" type="Label" parent="sly/lumafly_lantern"]
+z_index = 5
+offset_left = 1102.0
+offset_top = 810.0
+offset_right = 1314.0
+offset_bottom = 919.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 80
+text = "1,800"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="label" type="Label" parent="sly/lumafly_lantern"]
+z_index = 5
+offset_left = 908.0
+offset_top = -45.0
+offset_right = 1652.0
+offset_bottom = 91.52525
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 0
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 80
+text = "Lumafly Lantern"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 3
+
+[node name="leave" type="Node2D" parent="sly"]
+z_index = 5
+
+[node name="leave_text" type="Label" parent="sly/leave"]
+visible = false
+offset_left = 674.0
+offset_top = 32.0
+offset_right = 1922.0
+offset_bottom = 1042.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 110
+text = "Leave Without Buying an Item"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true

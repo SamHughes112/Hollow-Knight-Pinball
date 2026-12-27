@@ -46,6 +46,7 @@ event_player:
     - stop_mode_saucer
     - stop_mode_shot_grouper
     - stop_mode_slingshots
+    - stop_mode_sly
     - stop_mode_soul_controller
     - stop_mode_targets
     - stop_mode_travel_dirtmouth_to_frogotten_crossroads

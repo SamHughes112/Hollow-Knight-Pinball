@@ -60,3 +60,11 @@ player_vars:
     initial_value: 5
   gruz_mother_completed:
     initial_value: 0
+
+#Sly Shop
+  bought_sly_mask1:
+   initial_value: 0
+  bought_sly_vessel1:
+    initial_value: 0
+  has_lumafly_lantern:
+    initial_value: 0

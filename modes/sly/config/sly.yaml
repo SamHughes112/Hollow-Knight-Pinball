@@ -1,0 +1,72 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_sly
+  stop_events: stop_mode_sly
+  priority: 300
+  code: mpf.modes.carousel.code.carousel.Carousel
+
+mode_settings:
+  selectable_items:
+    - mask1
+#not added to slideshow and will need a condition for key, needs to be added to the code below as well    - mask2
+    - vessel1
+#not added to slideshow and will need a condition for key, needs to be added to the code below as well    - vessel2
+    - lumafly_lantern
+    - leave
+  select_item_events: flipper_cancel
+  next_item_events: s_right_flipper_active
+  previous_item_events: s_left_flipper_active
+
+slide_player:
+  mode_sly_started: sly
+
+#add. add geo constraints, and constraints for not already having bought them
+#add. add some sort of can't buy warning
+#add. z index of 5 on the slideshow
+#add. add it to the mode select slideshow with dirtmoth and gruz mother as reqs
+#add. need a geo display in the shop
+event_player:
+  carousel_item_selected{item == 'mask1'}: 
+    - buy_sly_mask1
+    - stop_mode_sly
+  carousel_item_selected{item == 'vessel1'}: 
+    - buy_sly_vessel1
+    - stop_mode_sly
+  carousel_item_selected{item == 'lumafly_lantern'}:
+    - buy_sly_lumafly_lantern
+    - stop_mode_sly
+  carousel_item_selected{item == 'leave'}: 
+    - stop_mode_sly
+
+variable_player:
+  buy_sly_mask1:
+    geo:
+      int: -600
+      action: add
+    max_masks:
+      int: 1
+      action: add
+    masks:
+      int: 1
+      action: add
+    bought_sly_mask1:
+      int: 1
+      action: set
+  buy_sly_vessel1:
+    geo:
+      int: -1650
+      action: add
+    max_soul:
+      int: 3
+      action: add
+    bought_sly_vessel1:
+      int: 1
+      action: set
+  buy_sly_lumafly_lantern:
+    geo:
+     int: -1800
+     action: add
+    has_lumafly_lantern:
+      int: 1
+      action: set

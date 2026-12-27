@@ -17,6 +17,7 @@ shot_groups:
   gruz_mother_damage: 
     shots: gruz_mother_left_orbit, gruz_mother_right_orbit, gruz_mother_lane_to_pop
 
+#add. add something at the end for unlocking sly
 slide_player:
   mode_gruz_mother_started: gruz_mother
 
