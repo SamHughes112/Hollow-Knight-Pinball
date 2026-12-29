@@ -64,11 +64,20 @@ variable_player:
       action: add
     score: 10000*current_player.number_of_modes_completed
 
-#add. potentially move but couldn't because the effect gets cut off when he dies
+#add. potentially move but couldn't because the effect gets cut off when the mode ends
 sound_player:
   mode_false_knight_controller_stopped:
     false_knight_death:
       bus: effects
   mode_gruz_mother_stopped:
     generic_death:
+      bus: effects
+  buy_sly_mask1:
+    geo_deplete:
+      bus: effects
+  buy_sly_vessel1:
+    geo_deplete:
+      bus: effects
+  buy_sly_lumafly_lantern:
+    geo_deplete:
       bus: effects

@@ -1,31 +1,33 @@
 events:
   game_ended: 10
-  game_started: 269
+  game_started: 276
 missing_switches:
-  s_back_left_target: 32
-  s_back_middle_left_target: 32
-  s_back_middle_right_target: 32
-  s_back_right_target: 32
-  s_bottom_left_slingshot: 32
-  s_bottom_right_slingshot: 27
-  s_front_left_target: 3
-  s_front_middle_target: 10
-  s_front_right_target: 27
-  s_lane_to_pop: 19
-  s_left_inlane: 32
-  s_left_outlane: 32
-  s_pop_bumper: 27
-  s_ramp: 14
-  s_right_inlane: 27
-  s_right_orbit: 19
-  s_right_outlane: 32
-  s_start: 49
-  s_top_left_slingshot: 32
-  s_top_right_slingshot: 32
-  s_trough_1: 9
-  s_trough_2: 256
-  s_trough_3: 90
-  s_vuk: 2
+  s_back_left_target: 39
+  s_back_middle_left_target: 39
+  s_back_middle_right_target: 39
+  s_back_right_target: 39
+  s_bottom_left_slingshot: 39
+  s_bottom_right_slingshot: 34
+  s_front_left_target: 10
+  s_front_middle_target: 17
+  s_front_right_target: 34
+  s_lane_to_pop: 26
+  s_left_inlane: 39
+  s_left_orbit: 7
+  s_left_outlane: 39
+  s_pop_bumper: 34
+  s_ramp: 21
+  s_right_inlane: 34
+  s_right_orbit: 26
+  s_right_outlane: 39
+  s_saucer: 7
+  s_start: 56
+  s_top_left_slingshot: 39
+  s_top_right_slingshot: 39
+  s_trough_1: 16
+  s_trough_2: 263
+  s_trough_3: 97
+  s_vuk: 9
 player:
   score:
     average: 332836
@@ -99,14 +101,14 @@ switches:
   s_front_middle_target: 22
   s_front_right_target: 18
   s_lane_to_pop: 274
-  s_left_flipper: 463
+  s_left_flipper: 511
   s_left_inlane: 12
   s_left_orbit: 745
   s_left_outlane: 8
-  s_plunger_lane: 455
+  s_plunger_lane: 463
   s_pop_bumper: 95
   s_ramp: 147
-  s_right_flipper: 664
+  s_right_flipper: 724
   s_right_inlane: 18
   s_right_orbit: 309
   s_right_outlane: 14

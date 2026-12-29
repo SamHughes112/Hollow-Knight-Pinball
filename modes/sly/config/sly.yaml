@@ -8,11 +8,11 @@ mode:
 
 mode_settings:
   selectable_items:
-    - mask1
-#not added to slideshow and will need a condition for key, needs to be added to the code below as well    - mask2
-    - vessel1
-#not added to slideshow and will need a condition for key, needs to be added to the code below as well    - vessel2
-    - lumafly_lantern
+    - mask1{current_player.bought_sly_mask1 == 0}
+#add. not added to slideshow and will need a condition for key, needs to be added to the code below as well    - mask2
+    - vessel1{current_player.bought_sly_vessel1 == 0}
+#add. not added to slideshow and will need a condition for key, needs to be added to the code below as well    - vessel2
+    - lumafly_lantern{current_player.has_lumafly_lantern == 0}
     - leave
   select_item_events: flipper_cancel
   next_item_events: s_right_flipper_active
@@ -21,14 +21,13 @@ mode_settings:
 slide_player:
   mode_sly_started: sly
 
-#add. add geo constraints, and constraints for not already having bought them
+#add. add geo constraints
 #add. add some sort of can't buy warning
+#add. have the mode not show up if he has no stock
 #add. a background
 #add. add it to the mode select slideshow with dirtmoth and gruz mother as reqs
 #add. need a geo display in the shop
-#add. add ways to jump through the game quickly
-#add. scoring for aquiring items be pretty generous
-#add. sound effects for entering leaving and buying items
+#add. sound effects for entering leaving without buying
 event_player:
   carousel_item_selected{item == 'mask1'}: 
     - buy_sly_mask1
@@ -56,6 +55,7 @@ variable_player:
     bought_sly_mask1:
       int: 1
       action: set
+    score: 100000
   buy_sly_vessel1:
     geo:
       int: -1650
@@ -66,6 +66,7 @@ variable_player:
     bought_sly_vessel1:
       int: 1
       action: set
+    score: 250000
   buy_sly_lumafly_lantern:
     geo:
      int: -1800
@@ -73,3 +74,9 @@ variable_player:
     has_lumafly_lantern:
       int: 1
       action: set
+    score: 300000
+
+sound_player:
+  mode_sly_started:
+    sly_start:
+      bus: effects
