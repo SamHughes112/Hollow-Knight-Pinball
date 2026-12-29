@@ -1,4 +1,4 @@
-[gd_scene load_steps=9 format=3 uid="uid://mkl75c2yicip"]
+[gd_scene load_steps=10 format=3 uid="uid://mkl75c2yicip"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_osw5t"]
 [ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="2_ijjx3"]
@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://damxwo1764vh5" path="res://godot_assets/carousel selection/False_Knight_Sprite.png" id="6_p3xnr"]
 [ext_resource type="Texture2D" uid="uid://105qmskl7m5a" path="res://godot_assets/carousel selection/Gruz_Mother_Sprite.png" id="7_ijjx3"]
 [ext_resource type="Texture2D" uid="uid://b85cyck5clkc7" path="res://godot_assets/carousel selection/Sly_Sprite.png" id="7_qj4st"]
+[ext_resource type="Texture2D" uid="uid://xs6roabqs6x3" path="res://godot_assets/carousel selection/froggoten_crossroads_to_greenpath.png" id="9_vasbt"]
 
 [node name="carousel_mode_select" type="Control"]
 z_index = 5
@@ -70,6 +71,7 @@ text = "Travel Between Dirtmouth and The Frogotten Crossroads"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="false_knight_controller" type="Node2D" parent="carousel_mode_select"]
 z_index = 5
@@ -138,6 +140,29 @@ autowrap_mode = 2
 position = Vector2(1280, 558)
 scale = Vector2(2.5902271, 2.5902271)
 texture = ExtResource("7_ijjx3")
+
+[node name="travel_frogotten_crossroads_to_greenpath" type="Node2D" parent="carousel_mode_select"]
+z_index = 5
+
+[node name="FrogottenCrossroadsandGreenpath" type="Sprite2D" parent="carousel_mode_select/travel_frogotten_crossroads_to_greenpath"]
+position = Vector2(1260, 625)
+scale = Vector2(1.1586331, 1.1586331)
+texture = ExtResource("9_vasbt")
+
+[node name="dirtmouth_to_crossroads_text" type="Label" parent="carousel_mode_select/travel_frogotten_crossroads_to_greenpath"]
+offset_left = 634.0
+offset_top = 28.0
+offset_right = 1882.0
+offset_bottom = 233.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_ijjx3")
+theme_override_font_sizes/font_size = 70
+text = "Travel Between The Frogotten Crossroads and Greenpath"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="leave" type="Node2D" parent="carousel_mode_select"]
 z_index = 5

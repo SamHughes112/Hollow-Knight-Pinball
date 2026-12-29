@@ -46,9 +46,6 @@ variable_player:
     mode_active:
       int: 0
       action: set
-  
-#add. add a slide in the carousel mode select
-#add. limit to after a false knight completion
 
 event_player:
   timer_frogotten_crossroads_to_greenpath_end_timer_complete:
