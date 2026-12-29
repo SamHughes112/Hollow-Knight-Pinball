@@ -1,0 +1,96 @@
+#config_version=6
+
+mode:
+  start_events: start_mode_travel_frogotten_crossroads_to_greenpath
+  stop_events: stop_mode_travel_frogotten_crossroads_to_greenpath
+  priority: 300
+  code: mpf.modes.carousel.code.carousel.Carousel
+
+slide_player:
+  mode_travel_frogotten_crossroads_to_greenpath_started: travel_frogotten_crossroads_to_greenpath
+
+variable_player:
+  mode_travel_frogotten_crossroads_to_greenpath_started:
+    travel_progress:
+      int: 0
+      action: set
+    score: 10000
+    mode_active:
+      int: 1
+      action: set
+    time_remaining_travel:
+      float: 40.0
+      action: set
+    travel_shots_remaining:
+      int: 3
+      action: set
+  travel_hit:
+    travel_progress:
+      int: 1
+      action: add
+    score: 40000
+    geo:
+      int: 20
+      action: add
+  timer_frogotten_crossroads_to_greenpath_end_timer_tick:
+    time_remaining_travel:
+      float: -0.4
+      action: add
+    travel_shots_remaining: 
+      int: 3 - current_player.travel_progress
+      action: set
+  mode_travel_frogotten_crossroads_to_greenpath_will_stop:
+    travel_progress:
+      int: 0
+      action: set
+    mode_active:
+      int: 0
+      action: set
+  
+#add. add a slide in the carousel mode select
+#add. limit to after a false knight completion
+
+event_player:
+  timer_frogotten_crossroads_to_greenpath_end_timer_complete:
+    - stop_mode_travel_frogotten_crossroads_to_greenpath
+  travel_hit{current_player.travel_progress == 2 and current_player.frogotten_crossroads_active == 1}:
+    - mode_completed
+    - stop_mode_travel_frogotten_crossroads_to_greenpath
+    - start_mode_greenpath
+    - stop_mode_frogotten_crossroads
+  travel_hit{current_player.travel_progress == 2 and current_player.greenpath_active == 1}:
+    - mode_completed
+    - stop_mode_travel_frogotten_crossroads_to_greenpath
+    - stop_mode_greenpath
+    - start_mode_frogotten_crossroads
+  travel_hit:
+   - gain_soul
+
+
+mode_settings:
+  selectable_items:
+    - travel_1
+    - travel_2
+    - travel_3
+  next_item_events: timer_frogotten_crossroads_to_greenpath_display_timer_complete
+
+timers:
+  frogotten_crossroads_to_greenpath_display_timer:
+    end_value: 1
+    tick_interval: 5s
+    start_running: true
+    restart_on_complete: true
+    control_events:
+      - event: flipper_cradle
+        action: stop
+      - event: flipper_cradle_release
+        action: restart
+  frogotten_crossroads_to_greenpath_end_timer:
+    end_value: 100
+    tick_interval: 0.4s
+    start_running: true
+    control_events:
+      - event: flipper_cradle
+        action: stop
+      - event: flipper_cradle_release
+        action: start

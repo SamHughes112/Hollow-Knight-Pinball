@@ -27,11 +27,11 @@ player_vars:
     initial_value: 0
   travel_progress:
     initial_value: 0
-  travel_time_remaining_travel_dirtmouth_to_frogotten_crossroads:
+  time_remaining_travel:
     value_type: float
     initial_value: 40
-  travel_shots_remaining_travel_dirtmouth_to_frogotten_crossroads:
-    initial_value: 2
+  travel_shots_remaining:
+    initial_value: 3
   frogotten_crossroads_active:
     initial_value: 0
   greenpath_active:

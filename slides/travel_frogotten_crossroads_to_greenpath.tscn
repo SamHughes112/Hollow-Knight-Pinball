@@ -1,0 +1,100 @@
+[gd_scene load_steps=8 format=3 uid="uid://dgicfe43peuxq"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_hmptl"]
+[ext_resource type="Script" uid="uid://dpe3dq8axt3g7" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="2_3tely"]
+[ext_resource type="Texture2D" uid="uid://c55n7uvcbknn4" path="res://godot_assets/Travel Frogotten Crossroads to Greenpath/travel_1.JPG" id="3_hmptl"]
+[ext_resource type="Texture2D" uid="uid://cx6qm212nlvr7" path="res://godot_assets/Travel Frogotten Crossroads to Greenpath/travel_2.JPG" id="4_3tely"]
+[ext_resource type="Texture2D" uid="uid://v6vtkta0f0du" path="res://godot_assets/Travel Frogotten Crossroads to Greenpath/travel_3.JPG" id="5_afrei"]
+[ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="6_ayarn"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="7_ulnbn"]
+
+[node name="travel_frogotten_crossroads_to_greenpath" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1246.0
+offset_bottom = 1022.0
+script = ExtResource("1_hmptl")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="travel_frogotten_crossroads_to_greenpath" type="Control" parent="."]
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("2_3tely")
+carousel_name = "travel_frogotten_crossroads_to_greenpath"
+metadata/_custom_type_script = "uid://dpe3dq8axt3g7"
+
+[node name="travel_1" type="Sprite2D" parent="travel_frogotten_crossroads_to_greenpath"]
+z_index = 1
+position = Vector2(841.00006, 404)
+scale = Vector2(1.9726559, 1.9726563)
+texture = ExtResource("3_hmptl")
+
+[node name="travel_2" type="Sprite2D" parent="travel_frogotten_crossroads_to_greenpath"]
+z_index = 1
+position = Vector2(900, 413)
+scale = Vector2(1.99375, 1.99375)
+texture = ExtResource("4_3tely")
+
+[node name="travel_3" type="Sprite2D" parent="travel_frogotten_crossroads_to_greenpath"]
+z_index = 1
+position = Vector2(1010, 423)
+scale = Vector2(1.9908855, 1.9854168)
+texture = ExtResource("5_afrei")
+
+[node name="shots_left" type="Label" parent="."]
+z_index = 1
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 230.0
+offset_top = -3.0
+offset_right = 665.0
+offset_bottom = -749.0
+grow_horizontal = 0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
+theme_override_constants/shadow_outline_size = 1
+theme_override_fonts/font = ExtResource("6_ayarn")
+theme_override_font_sizes/font_size = 80
+text = "Shots Left"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("7_ulnbn")
+variable_name = "travel_shots_remaining"
+comma_separate = true
+min_digits = 0
+template_string = "Shots Left: %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="timer" type="Label" parent="."]
+z_index = 2
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -192.0
+offset_top = 11.0
+offset_right = 665.0
+offset_bottom = 120.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 23
+theme_override_constants/shadow_outline_size = 1
+theme_override_fonts/font = ExtResource("6_ayarn")
+theme_override_font_sizes/font_size = 80
+text = "Time Remaining 40.0"
+horizontal_alignment = 2
+vertical_alignment = 1
+text_overrun_behavior = 1
+script = ExtResource("7_ulnbn")
+variable_name = "time_remaining_travel"
+comma_separate = true
+min_digits = 0
+template_string = "Time Remaining: %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
