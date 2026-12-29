@@ -1,29 +1,31 @@
 events:
   game_ended: 11
-  game_started: 284
+  game_started: 286
 missing_switches:
-  s_back_left_target: 47
-  s_back_middle_left_target: 47
-  s_back_middle_right_target: 47
-  s_back_right_target: 47
-  s_bottom_left_slingshot: 47
-  s_bottom_right_slingshot: 42
-  s_front_middle_target: 25
-  s_front_right_target: 42
-  s_lane_to_pop: 34
-  s_left_inlane: 47
-  s_left_outlane: 47
-  s_pop_bumper: 3
-  s_ramp: 29
-  s_right_inlane: 42
-  s_right_orbit: 34
-  s_right_outlane: 47
-  s_start: 64
-  s_top_left_slingshot: 47
-  s_top_right_slingshot: 47
-  s_trough_1: 2
-  s_trough_2: 271
-  s_trough_3: 105
+  s_back_left_target: 49
+  s_back_middle_left_target: 49
+  s_back_middle_right_target: 49
+  s_back_right_target: 49
+  s_bottom_left_slingshot: 49
+  s_bottom_right_slingshot: 44
+  s_front_left_target: 1
+  s_front_middle_target: 27
+  s_front_right_target: 44
+  s_lane_to_pop: 36
+  s_left_inlane: 49
+  s_left_outlane: 49
+  s_pop_bumper: 5
+  s_ramp: 31
+  s_right_inlane: 44
+  s_right_orbit: 36
+  s_right_outlane: 49
+  s_saucer: 1
+  s_start: 66
+  s_top_left_slingshot: 49
+  s_top_right_slingshot: 49
+  s_trough_1: 4
+  s_trough_2: 273
+  s_trough_3: 107
   s_vuk: 1
 player:
   score:
@@ -50,20 +52,20 @@ shots:
   bakc_middle_left_target: 4
   bottom_left_slingshot: 8
   bottom_right_slingshot: 2
-  front_left_target: 598
+  front_left_target: 607
   front_left_target_mask: 242
   front_middle_target: 21
   front_middle_target_mask: 2
   front_right_target: 17
   front_right_target_mask: 3
   gruz_mother_lane_to_pop: 4
-  gruz_mother_left_orbit: 108
+  gruz_mother_left_orbit: 114
   gruz_mother_right_orbit: 4
   lane_to_pop: 272
   left_inlane: 11
-  left_orbit: 933
+  left_orbit: 1328
   left_orbit_mask: 50
-  left_orbit_travel: 746
+  left_orbit_travel: 1141
   left_orbit_travel_dirtmouth_to_frogotten_crossroads: 96
   left_outlane: 7
   pop_bumper: 97
@@ -76,17 +78,17 @@ shots:
   right_orbit_travel: 8
   right_orbit_travel_dirtmouth_to_frogotten_crossroads: 44
   right_outlane: 13
-  saucer: 243
+  saucer: 250
   saucer_dirtmouth: 21
   saucer_frogotten_crossroads: 4
-  saucer_lock: 203
+  saucer_lock: 210
   saucer_mask: 21
   top_left_slingshot: 4
   top_right_slingshot: 7
-  vuk: 339
+  vuk: 344
   vuk_dirtmouth: 196
   vuk_frogotten_crossroads: 45
-  vuk_lock: 18
+  vuk_lock: 23
 switches:
   s_back_left_target: 8
   s_back_middle_left_target: 6
@@ -94,26 +96,26 @@ switches:
   s_back_right_target: 4
   s_bottom_left_slingshot: 34
   s_bottom_right_slingshot: 28
-  s_front_left_target: 598
+  s_front_left_target: 607
   s_front_middle_target: 22
   s_front_right_target: 18
   s_lane_to_pop: 274
-  s_left_flipper: 570
+  s_left_flipper: 591
   s_left_inlane: 12
-  s_left_orbit: 935
+  s_left_orbit: 1330
   s_left_outlane: 8
-  s_plunger_lane: 473
+  s_plunger_lane: 475
   s_pop_bumper: 97
   s_ramp: 147
-  s_right_flipper: 807
+  s_right_flipper: 833
   s_right_inlane: 18
   s_right_orbit: 309
   s_right_outlane: 14
-  s_saucer: 250
+  s_saucer: 257
   s_start: 68
   s_top_left_slingshot: 25
   s_top_right_slingshot: 26
   s_trough_1: 88
   s_trough_2: 9
   s_trough_3: 53
-  s_vuk: 359
+  s_vuk: 364

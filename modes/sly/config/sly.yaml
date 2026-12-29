@@ -21,8 +21,6 @@ mode_settings:
 slide_player:
   mode_sly_started: sly
 
-#add. have the mode not show up if he has no stock or can't aford
-#add. fix positioning of the instruction text
 event_player:
   carousel_item_selected{item == 'mask1'}: 
     - buy_sly_mask1

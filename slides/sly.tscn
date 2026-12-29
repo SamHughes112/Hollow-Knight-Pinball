@@ -18,11 +18,11 @@ script = ExtResource("1_ks4ca")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
 [node name="sly_background" type="Sprite2D" parent="."]
-position = Vector2(537, 398)
+position = Vector2(537.00006, 520)
 scale = Vector2(1.9770833, 1.9770833)
 texture = ExtResource("2_8trh0")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="extended_background_scene" type="ColorRect" parent="."]
 layout_mode = 0
 offset_left = 1694.0
 offset_top = -93.0
@@ -33,10 +33,10 @@ color = Color(0, 0, 0, 1)
 [node name="Explination Text" type="Label" parent="."]
 z_index = 5
 layout_mode = 0
-offset_left = 86.0
-offset_top = 311.0
-offset_right = 573.0
-offset_bottom = 756.0
+offset_left = 50.0
+offset_top = 32.0
+offset_right = 1129.0
+offset_bottom = 477.0
 theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
 theme_override_constants/outline_size = 15
 theme_override_constants/shadow_outline_size = 0
