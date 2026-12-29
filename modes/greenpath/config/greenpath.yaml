@@ -1,0 +1,29 @@
+mode:
+  start_events: start_mode_greenpath
+  stop_events: stop_mode_greenpath
+  priority: 250
+
+slide_player:
+  mode_greenpath_started: greenpath
+
+sound_player:
+  mode_greenpath_started:
+    greenpath:
+      bus: music
+      loops: -1
+  mode_greenpath_will_stop:
+    greenpath:
+      action: stop
+
+event_player:
+  locks_hit{current_player.mode_active == 0}: start_mode_carousel_mode_select
+
+variable_player:
+  mode_greenpath_started:
+    greenpath_active:
+      int: 1
+      action: set
+  mode_greenpath_will_stop:
+    greenpath_active:
+      int: 0
+      action: set
