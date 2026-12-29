@@ -1,12 +1,14 @@
-[gd_scene load_steps=8 format=3 uid="uid://ch3gk1auqcfgn"]
+[gd_scene load_steps=10 format=3 uid="uid://ch3gk1auqcfgn"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_ks4ca"]
+[ext_resource type="Texture2D" uid="uid://ck4fiapcdmvui" path="res://godot_assets/Sly/sly_background.JPG" id="2_8trh0"]
 [ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="2_n2gwm"]
 [ext_resource type="Texture2D" uid="uid://c2hobv82nwtxo" path="res://godot_assets/base_mode_assets/Geo.png" id="3_tnyi0"]
 [ext_resource type="Script" uid="uid://dpe3dq8axt3g7" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="3_ylaws"]
 [ext_resource type="Texture2D" uid="uid://grluojgvkbrl" path="res://godot_assets/base_mode_assets/full_mask.png" id="5_abovy"]
 [ext_resource type="Texture2D" uid="uid://dd4bbepkc2tl7" path="res://godot_assets/Upgrades/soul_vessel.png" id="6_8trh0"]
 [ext_resource type="Texture2D" uid="uid://858l6ndg5vw1" path="res://godot_assets/Upgrades/lumafly_lantern.png" id="7_ahoh0"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="8_abovy"]
 
 [node name="sly" type="Control"]
 z_index = 5
@@ -14,6 +16,19 @@ layout_mode = 3
 anchors_preset = 0
 script = ExtResource("1_ks4ca")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="sly_background" type="Sprite2D" parent="."]
+position = Vector2(537, 398)
+scale = Vector2(1.9770833, 1.9770833)
+texture = ExtResource("2_8trh0")
+
+[node name="ColorRect" type="ColorRect" parent="."]
+layout_mode = 0
+offset_left = 1694.0
+offset_top = -93.0
+offset_right = 1928.0
+offset_bottom = 1113.0
+color = Color(0, 0, 0, 1)
 
 [node name="Explination Text" type="Label" parent="."]
 z_index = 5
@@ -44,6 +59,7 @@ metadata/_custom_type_script = "uid://dpe3dq8axt3g7"
 
 [node name="mask1" type="Node2D" parent="sly"]
 z_index = 5
+position = Vector2(155, 13)
 
 [node name="mask" type="Sprite2D" parent="sly/mask1"]
 z_index = 5
@@ -66,6 +82,7 @@ text = "600"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="label" type="Label" parent="sly/mask1"]
 z_index = 5
@@ -82,6 +99,7 @@ text = "Extra Mask"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="geo" type="Sprite2D" parent="sly/mask1"]
 z_index = 5
@@ -91,6 +109,7 @@ texture = ExtResource("3_tnyi0")
 
 [node name="vessel1" type="Node2D" parent="sly"]
 z_index = 5
+position = Vector2(155, 13)
 
 [node name="vessel" type="Sprite2D" parent="sly/vessel1"]
 z_index = 5
@@ -113,6 +132,7 @@ text = "1,650"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="label" type="Label" parent="sly/vessel1"]
 z_index = 5
@@ -129,6 +149,7 @@ text = "Extra Vessel"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="geo" type="Sprite2D" parent="sly/vessel1"]
 z_index = 5
@@ -138,6 +159,7 @@ texture = ExtResource("3_tnyi0")
 
 [node name="lumafly_lantern" type="Node2D" parent="sly"]
 z_index = 5
+position = Vector2(155, 13)
 
 [node name="lantern" type="Sprite2D" parent="sly/lumafly_lantern"]
 z_index = 5
@@ -160,6 +182,7 @@ text = "1,800"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="label" type="Label" parent="sly/lumafly_lantern"]
 z_index = 5
@@ -176,6 +199,7 @@ text = "Lumafly Lantern"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 3
+metadata/_edit_use_anchors_ = true
 
 [node name="geo" type="Sprite2D" parent="sly/lumafly_lantern"]
 z_index = 5
@@ -185,6 +209,7 @@ texture = ExtResource("3_tnyi0")
 
 [node name="leave" type="Node2D" parent="sly"]
 z_index = 5
+position = Vector2(155, 13)
 
 [node name="leave_text" type="Label" parent="sly/leave"]
 z_index = 5
@@ -201,3 +226,33 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 metadata/_edit_use_anchors_ = true
+
+[node name="geo_display" type="Label" parent="."]
+z_index = 5
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 152.0
+offset_top = 26.0
+offset_right = 253.0
+offset_bottom = 124.0
+grow_vertical = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 1
+theme_override_fonts/font = ExtResource("2_n2gwm")
+theme_override_font_sizes/font_size = 72
+text = "123"
+vertical_alignment = 1
+script = ExtResource("8_abovy")
+variable_name = "geo"
+comma_separate = true
+min_digits = 1
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="geo_icon" type="Sprite2D" parent="."]
+z_index = 5
+position = Vector2(86, 71)
+scale = Vector2(1.6935484, 1.6935484)
+texture = ExtResource("3_tnyi0")

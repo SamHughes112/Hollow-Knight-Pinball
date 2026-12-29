@@ -8,11 +8,11 @@ mode:
 
 mode_settings:
   selectable_items:
-    - mask1{current_player.bought_sly_mask1 == 0}
+    - mask1{current_player.bought_sly_mask1 == 0 and current_player.geo >= 600}
 #add. not added to slideshow and will need a condition for key, needs to be added to the code below as well    - mask2
-    - vessel1{current_player.bought_sly_vessel1 == 0}
+    - vessel1{current_player.bought_sly_vessel1 == 0 and current_player.geo >= 1650}
 #add. not added to slideshow and will need a condition for key, needs to be added to the code below as well    - vessel2
-    - lumafly_lantern{current_player.has_lumafly_lantern == 0}
+    - lumafly_lantern{current_player.has_lumafly_lantern == 0 and current_player.geo >= 1800}
     - leave
   select_item_events: flipper_cancel
   next_item_events: s_right_flipper_active
@@ -21,13 +21,8 @@ mode_settings:
 slide_player:
   mode_sly_started: sly
 
-#add. add geo constraints
-#add. add some sort of can't buy warning
-#add. have the mode not show up if he has no stock
-#add. a background
-#add. add it to the mode select slideshow with dirtmoth and gruz mother as reqs
-#add. need a geo display in the shop
-#add. sound effects for entering leaving without buying
+#add. have the mode not show up if he has no stock or can't aford
+#add. fix positioning of the instruction text
 event_player:
   carousel_item_selected{item == 'mask1'}: 
     - buy_sly_mask1
