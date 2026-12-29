@@ -1,32 +1,32 @@
 events:
   game_ended: 11
-  game_started: 286
+  game_started: 287
 missing_switches:
-  s_back_left_target: 49
-  s_back_middle_left_target: 49
-  s_back_middle_right_target: 49
-  s_back_right_target: 49
-  s_bottom_left_slingshot: 49
-  s_bottom_right_slingshot: 44
-  s_front_left_target: 1
-  s_front_middle_target: 27
-  s_front_right_target: 44
-  s_lane_to_pop: 36
-  s_left_inlane: 49
-  s_left_outlane: 49
-  s_pop_bumper: 5
-  s_ramp: 31
-  s_right_inlane: 44
-  s_right_orbit: 36
-  s_right_outlane: 49
-  s_saucer: 1
-  s_start: 66
-  s_top_left_slingshot: 49
-  s_top_right_slingshot: 49
-  s_trough_1: 4
-  s_trough_2: 273
-  s_trough_3: 107
-  s_vuk: 1
+  s_back_left_target: 50
+  s_back_middle_left_target: 50
+  s_back_middle_right_target: 50
+  s_back_right_target: 50
+  s_bottom_left_slingshot: 50
+  s_bottom_right_slingshot: 45
+  s_front_left_target: 2
+  s_front_middle_target: 28
+  s_front_right_target: 45
+  s_lane_to_pop: 37
+  s_left_inlane: 50
+  s_left_orbit: 1
+  s_left_outlane: 50
+  s_pop_bumper: 6
+  s_ramp: 32
+  s_right_inlane: 45
+  s_right_orbit: 37
+  s_right_outlane: 50
+  s_saucer: 2
+  s_start: 67
+  s_top_left_slingshot: 50
+  s_top_right_slingshot: 50
+  s_trough_1: 5
+  s_trough_2: 274
+  s_trough_3: 108
 player:
   score:
     average: 388404
@@ -85,10 +85,10 @@ shots:
   saucer_mask: 21
   top_left_slingshot: 4
   top_right_slingshot: 7
-  vuk: 344
+  vuk: 345
   vuk_dirtmouth: 196
   vuk_frogotten_crossroads: 45
-  vuk_lock: 23
+  vuk_lock: 24
 switches:
   s_back_left_target: 8
   s_back_middle_left_target: 6
@@ -100,14 +100,14 @@ switches:
   s_front_middle_target: 22
   s_front_right_target: 18
   s_lane_to_pop: 274
-  s_left_flipper: 591
+  s_left_flipper: 593
   s_left_inlane: 12
   s_left_orbit: 1330
   s_left_outlane: 8
-  s_plunger_lane: 475
+  s_plunger_lane: 476
   s_pop_bumper: 97
   s_ramp: 147
-  s_right_flipper: 833
+  s_right_flipper: 835
   s_right_inlane: 18
   s_right_orbit: 309
   s_right_outlane: 14
@@ -118,4 +118,4 @@ switches:
   s_trough_1: 88
   s_trough_2: 9
   s_trough_3: 53
-  s_vuk: 364
+  s_vuk: 365

@@ -1,0 +1,17 @@
+[gd_scene load_steps=3 format=3 uid="uid://dsmv8kqfsjdfc"]
+
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_0ivku"]
+[ext_resource type="Texture2D" uid="uid://be0ii11x12vsu" path="res://godot_assets/Greenpath/greenpath_bench.JPG" id="2_0ivku"]
+
+[node name="greenpath" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_0ivku")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="greenpath_bench" type="Sprite2D" parent="."]
+position = Vector2(768.99994, 414.00003)
+scale = Vector2(1.9336808, 1.9336804)
+texture = ExtResource("2_0ivku")
