@@ -12,6 +12,7 @@ event_player:
     - stop_mode_false_knight_stun
     - stop_mode_false_knight_attack
     - stop_mode_gruz_mother
+    - stop_mode_hornet_one
 
 slide_player:
   player_masks:
