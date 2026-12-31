@@ -15,6 +15,7 @@ sound_player:
       loops: -1
   mode_dirtmouth_will_stop:
     dirtmouth:
+      bus: music
       action: stop
 
 event_player:

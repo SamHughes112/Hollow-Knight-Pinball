@@ -27,6 +27,7 @@ sound_player:
       loops: -1
   mode_forgotten_crossroads_will_stop:
     crossroads:
+      bus: music
       action: stop
 
 variable_player:

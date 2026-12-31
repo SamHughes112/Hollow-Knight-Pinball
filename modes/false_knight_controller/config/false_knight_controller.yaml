@@ -33,6 +33,7 @@ sound_player:
       loops: -1
   mode_false_knight_controller_will_stop:
     false_knight:
+      bus: music
       action: stop
 
 slide_player:

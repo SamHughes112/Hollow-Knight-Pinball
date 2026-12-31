@@ -63,6 +63,7 @@ sound_player:
       loops: -1
   mode_gruz_mother_will_stop:
     decisive_battle:
+      bus: music
       action: stop
   gruz_mother_damage_hit:
     generic_damage:

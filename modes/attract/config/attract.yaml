@@ -31,6 +31,7 @@ sound_player:
       loops: -1
   mode_attract_will_stop:
     hollow_knight_theme:
+      bus: music
       action: stop
 
 timers:

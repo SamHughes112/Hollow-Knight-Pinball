@@ -43,6 +43,16 @@ event_player:
     - mode_completed
     - stop_mode_hornet_one
 
+sound_player:
+  mode_hornet_one_started:
+    hornet:
+      bus: music
+      loops: -1
+  mode_hornet_one_will_stop:
+    hornet:
+      bus: music
+      action: stop
+
 accruals:
   hornet_stun:
     events:
@@ -51,3 +61,9 @@ accruals:
       - lane_to_pop_hit
     events_when_complete: hornet_one_damage
     disable_on_complete: false
+
+#add. dealing damage to the player
+#add. sound effects
+#add. add the mothwing cloak
+#add. to carousel mode select with visuals, limit by location and not having been completed
+#add. visuals for the mode itself
