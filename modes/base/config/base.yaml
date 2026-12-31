@@ -37,6 +37,7 @@ event_player:
     - stop_mode_geo_controller
     - stop_mode_greenpath
     - stop_mode_gruz_mother
+    - stop_mode_hornet_one
     - stop_mode_lane_to_pop
     - stop_mode_lanes
     - stop_mode_left_orbit

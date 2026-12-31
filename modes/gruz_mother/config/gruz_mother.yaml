@@ -49,8 +49,8 @@ variable_player:
 
 event_player:
   gruz_mother_damage_hit{current_player.gruz_mother_health <= 0}:
-    - stop_mode_gruz_mother
     - mode_completed
+    - stop_mode_gruz_mother
   gruz_mother_damage_hit:
     - gain_soul
   timer_gruz_mother_attack_timer_complete:

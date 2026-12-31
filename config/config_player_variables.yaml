@@ -70,3 +70,9 @@ player_vars:
     initial_value: 0
   has_lumafly_lantern:
     initial_value: 0
+
+#Hornet One
+  hornet_one_health:
+    initial_value: 1
+  hornet_one_completed:
+    initial_value: 0

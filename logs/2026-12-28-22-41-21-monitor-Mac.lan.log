@@ -4,3 +4,6 @@
 2026-12-29 08:26:56,184 : INFO : BCP Client : Connected to MPF
 2026-12-29 08:31:24,178 : INFO : BCP Client : Connected to MPF
 2026-12-29 08:32:59,177 : INFO : BCP Client : Connected to MPF
+2026-12-29 17:53:44,887 : INFO : root : MPF Monitor run loop ended.
+2026-12-29 17:53:44,892 : INFO : root : Stopping child threads... (0 remaining)
+2026-12-29 17:53:44,896 : INFO : root : All child threads stopped.
