@@ -70,8 +70,8 @@ counters:
     count_complete_value: 3
     events_when_complete: deal_damage_to_player
     disable_on_complete: false
+    reset_events: hornet_one_damage
 
 #add. sound effects
 #add. add the mothwing cloak
-#add. to carousel mode select with visuals, limit by location and not having been completed
 #add. visuals for the mode itself

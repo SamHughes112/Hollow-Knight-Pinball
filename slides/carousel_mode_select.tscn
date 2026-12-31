@@ -1,4 +1,4 @@
-[gd_scene load_steps=10 format=3 uid="uid://mkl75c2yicip"]
+[gd_scene load_steps=11 format=3 uid="uid://mkl75c2yicip"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_osw5t"]
 [ext_resource type="FontFile" uid="uid://dumvfllyi8lf3" path="res://godot_assets/Cinzel/static/Cinzel-Regular.ttf" id="2_ijjx3"]
@@ -9,6 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://105qmskl7m5a" path="res://godot_assets/carousel selection/Gruz_Mother_Sprite.png" id="7_ijjx3"]
 [ext_resource type="Texture2D" uid="uid://b85cyck5clkc7" path="res://godot_assets/carousel selection/Sly_Sprite.png" id="7_qj4st"]
 [ext_resource type="Texture2D" uid="uid://xs6roabqs6x3" path="res://godot_assets/carousel selection/froggoten_crossroads_to_greenpath.png" id="9_vasbt"]
+[ext_resource type="Texture2D" uid="uid://cuejlj34t5xlu" path="res://godot_assets/carousel selection/Hornet_One.png" id="10_rri61"]
 
 [node name="carousel_mode_select" type="Control"]
 z_index = 5
@@ -135,6 +136,7 @@ text = "Gruz Mother"
 horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
 
 [node name="Gruz_Mother_Sprite" type="Sprite2D" parent="carousel_mode_select/gruz_mother"]
 position = Vector2(1280, 558)
@@ -163,6 +165,29 @@ horizontal_alignment = 1
 vertical_alignment = 1
 autowrap_mode = 2
 metadata/_edit_use_anchors_ = true
+
+[node name="hornet_one" type="Node2D" parent="carousel_mode_select"]
+z_index = 5
+
+[node name="hornet_one_text" type="Label" parent="carousel_mode_select/hornet_one"]
+offset_left = 659.0
+offset_top = 19.0
+offset_right = 1907.0
+offset_bottom = 224.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 15
+theme_override_fonts/font = ExtResource("2_ijjx3")
+theme_override_font_sizes/font_size = 70
+text = "Hornet"
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2
+metadata/_edit_use_anchors_ = true
+
+[node name="hornet_one_sprite" type="Sprite2D" parent="carousel_mode_select/hornet_one"]
+position = Vector2(1281, 560)
+scale = Vector2(2.7675543, 2.8854752)
+texture = ExtResource("10_rri61")
 
 [node name="leave" type="Node2D" parent="carousel_mode_select"]
 z_index = 5
