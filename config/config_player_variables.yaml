@@ -76,3 +76,7 @@ player_vars:
     initial_value: 1
   hornet_one_completed:
     initial_value: 0
+#add. add this for every mode
+#level 1 is mothwing cloak, level 2 is shade cloak make sure to use >=1 if just dash necesary
+  cloak_level:
+    initial_value: 0

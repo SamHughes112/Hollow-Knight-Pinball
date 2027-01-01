@@ -21,9 +21,13 @@ variable_player:
   mode_hornet_one_will_stop{current_player.hornet_one_health <= 0}:
     geo:
       int: 300
+      action: add
     hornet_one_completed:
       int: 1
       action: set
+    cloak_level:
+      int: 1
+      action: add
   hornet_one_damage:
     hornet_one_health:
       int: -1
@@ -67,7 +71,7 @@ accruals:
 counters:
   hornet_one_player_damage:
     count_events: targets_hit
-    count_complete_value: 3
+    count_complete_value: 3 + current_player.cloak_level
     events_when_complete: deal_damage_to_player
     disable_on_complete: false
     reset_events: hornet_one_damage

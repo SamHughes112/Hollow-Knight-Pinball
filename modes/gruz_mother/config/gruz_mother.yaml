@@ -72,7 +72,7 @@ sound_player:
 timers:
   gruz_mother_attack_timer:
     end_value: 1
-    tick_interval: 15s
+    tick_interval: 15 + (3 * current_player.cloak_level)
     start_running: true
     restart_on_complete: true
     control_events:
