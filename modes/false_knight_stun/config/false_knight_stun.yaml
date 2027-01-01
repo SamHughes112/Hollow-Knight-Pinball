@@ -27,9 +27,9 @@ sound_player:
 
 variable_player:
   mode_false_knight_stun_started:
-    score: 15000
+    score: 15000 * current_player.playfield_multiplier
   targets_hit:
-    score: 50000
+    score: 50000 * current_player.playfield_multiplier
     false_knight_health:
       int: -1
       action: add

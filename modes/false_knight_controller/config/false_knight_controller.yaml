@@ -10,7 +10,7 @@ variable_player:
     mode_active:
       int: 1
       action: set
-    score: 15000
+    score: 15000 * current_player.playfield_multiplier
     false_knight_health:
       int: 5
       action: set

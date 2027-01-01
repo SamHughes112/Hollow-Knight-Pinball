@@ -48,7 +48,7 @@ variable_player:
     bought_sly_mask1:
       int: 1
       action: set
-    score: 100000
+    score: 100000 * current_player.playfield_multiplier
   buy_sly_vessel1:
     geo:
       int: -1650
@@ -59,7 +59,7 @@ variable_player:
     bought_sly_vessel1:
       int: 1
       action: set
-    score: 250000
+    score: 250000 * current_player.playfield_multiplier
   buy_sly_lumafly_lantern:
     geo:
      int: -1800
@@ -67,7 +67,7 @@ variable_player:
     has_lumafly_lantern:
       int: 1
       action: set
-    score: 300000
+    score: 300000 * current_player.playfield_multiplier
 
 sound_player:
   mode_sly_started:

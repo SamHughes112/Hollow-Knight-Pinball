@@ -13,7 +13,7 @@ variable_player:
     hornet_one_health:
       int: 1
       action: set
-    score: 30000
+    score: 30000 * current_player.playfield_multiplier
   mode_hornet_one_will_stop:
     mode_active:
       int: 0
@@ -32,14 +32,14 @@ variable_player:
     hornet_one_health:
       int: -1
       action: add
-    score: 120000
+    score: 120000 * current_player.playfield_multiplier
   #small continuous shots but complete sets to make progress and deal damage and large score
   ramp_hit:
-    score: 20000
+    score: 20000 * current_player.playfield_multiplier
   right_orbit_hit:
-    score: 20000
+    score: 20000 * current_player.playfield_multiplier
   lane_to_pop_hit:
-    score: 20000
+    score: 20000 * current_player.playfield_multiplier
 
 event_player:
   hornet_one_damage{current_player.hornet_one_health <= 0}:
@@ -77,5 +77,4 @@ counters:
     reset_events: hornet_one_damage
 
 #add. sound effects
-#add. add the mothwing cloak
 #add. visuals for the mode itself

@@ -21,7 +21,7 @@ shot_groups:
 
 variable_player:
   lanes_hit:
-    score: 1100
+    score: 1100 * current_player.playfield_multiplier
     geo:
       int: 7
       action: add

@@ -28,7 +28,7 @@ shot_groups:
 
 variable_player:
   targets_hit:
-    score: 2500
+    score: 2500 * current_player.playfield_multiplier
     geo:
       int: 6
       action: add

@@ -65,7 +65,7 @@ variable_player:
     number_of_modes_completed:
       int: 1
       action: add
-    score: 10000*current_player.number_of_modes_completed
+    score: 10000*current_player.number_of_modes_completed * current_player.playfield_multiplier
 
 #add. potentially move but couldn't because the effect gets cut off when the mode ends
 sound_player:

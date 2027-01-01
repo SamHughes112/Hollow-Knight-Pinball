@@ -80,3 +80,7 @@ player_vars:
 #level 1 is mothwing cloak, level 2 is shade cloak make sure to use >=1 if just dash necesary
   cloak_level:
     initial_value: 0
+
+#add. add this to all scoring
+  playfield_multiplier:
+    intial_value: 1

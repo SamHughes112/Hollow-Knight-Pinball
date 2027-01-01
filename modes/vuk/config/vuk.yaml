@@ -11,7 +11,7 @@ shots:
 
 variable_player:
   vuk_hit:
-    score: 5000
+    score: 5000 * current_player.playfield_multiplier
     geo:
       int: 10
       action: add

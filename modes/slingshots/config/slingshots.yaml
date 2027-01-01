@@ -21,7 +21,7 @@ shot_groups:
 
 variable_player:
   slingshots_hit:
-    score: 1000
+    score: 1000 * current_player.playfield_multiplier
     geo:
       int: 1
       action: add

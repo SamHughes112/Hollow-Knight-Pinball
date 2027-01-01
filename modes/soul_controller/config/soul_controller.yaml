@@ -11,7 +11,7 @@ variable_player:
       int: 1
       action: add
   complete_heal:
-    score: 5000
+    score: 5000 * current_player.playfield_multiplier
     masks:
       int: 1
       action: add

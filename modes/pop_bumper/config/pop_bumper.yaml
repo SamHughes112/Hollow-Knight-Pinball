@@ -11,7 +11,7 @@ shots:
 
 variable_player:
   pop_bumper_hit:
-    score: 1110
+    score: 1110 * current_player.playfield_multiplier
     geo:
       int: 3
       action: add

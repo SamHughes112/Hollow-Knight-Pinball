@@ -26,7 +26,7 @@ variable_player:
     false_knight_armor:
       int: -1
       action: add
-    score: 10000
+    score: 10000 * current_player.playfield_multiplier
   mode_false_knight_attack_started:
     false_knight_armor:
       int: 1
